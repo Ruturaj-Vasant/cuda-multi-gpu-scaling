@@ -1,0 +1,158 @@
+=== host cuda2
+=== date 2026-11-25T22:36:42Z
+=== commit ed7d2f8
+=== others_before 
+=== query
+0, NVIDIA GeForce RTX 2080 Ti, 7.5, 11264 MiB, 2160 MHz, 7000 MHz, 3, 16, 595.104.02
+1, NVIDIA GeForce RTX 2080 Ti, 7.5, 11264 MiB, 2160 MHz, 7000 MHz, 3, 16, 595.104.02
+=== topo
+	GPU0	GPU1	CPU Affinity	NUMA Affinity	GPU NUMA ID
+GPU0	 X 	PHB	1,3,5,7,9,11	1		N/A
+GPU1	PHB	 X 	1,3,5,7,9,11	1		N/A
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+=== p2p
+ 	GPU0	GPU1	
+ GPU0	X	CNS	
+ GPU1	CNS	X	
+
+Legend:
+
+  X    = Self
+  OK   = Status Ok
+  CNS  = Chipset not supported
+  GNS  = GPU not supported
+  TNS  = Topology not supported
+  NS   = Not supported
+  U    = Unknown
+=== lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  40
+On-line CPU(s) list:                     0-39
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz
+CPU family:                              6
+Model:                                   63
+Thread(s) per core:                      2
+Core(s) per socket:                      10
+Socket(s):                               2
+Stepping:                                2
+CPU(s) scaling MHz:                      96%
+CPU max MHz:                             3300.0000
+CPU min MHz:                             1200.0000
+BogoMIPS:                                5193.53
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm xsaveopt cqm_llc cqm_occup_llc dtherm ida arat pln pts vnmi md_clear flush_l1d
+Virtualization:                          VT-x
+L1d cache:                               640 KiB (20 instances)
+L1i cache:                               640 KiB (20 instances)
+L2 cache:                                5 MiB (20 instances)
+L3 cache:                                50 MiB (2 instances)
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38
+NUMA node1 CPU(s):                       1,3,5,7,9,11,13,15,17,19,21,23,25,27,29,31,33,35,37,39
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             KVM: Mitigation: Split huge pages
+Vulnerability L1tf:                      Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+=== linktest
+GPUs: 2
+  GPU0: NVIDIA GeForce RTX 2080 Ti, sm_75, 68 SMs, 11.3 GB, bus 352-bit
+  GPU1: NVIDIA GeForce RTX 2080 Ti, sm_75, 68 SMs, 11.3 GB, bus 352-bit
+
+Host <-> GPU (pinned, 256 MB; latency = 8 B copy)
+  GPU0: H2D 11.85 GB/s, D2H 13.18 GB/s, H2D latency 4.7 us
+  GPU1: H2D 11.79 GB/s, D2H 13.18 GB/s, H2D latency 4.5 us
+
+P2P supported: GPU0->GPU1 no, GPU1->GPU0 no
+
+GPU0 -> GPU1, 256 MB
+  cudaMemcpyPeer, P2P NOT enabled (driver path): 5.83 GB/s, latency 10.7 us
+  staged via pinned host (D2H then H2D):        6.23 GB/s, latency 9.8 us
+=== devprobe 0
+PROBE,spec,NVIDIA GeForce RTX 2080 Ti,sm_75,SMs=68,clock_MHz=1635,mem_clock_MHz=7000,bus_bits=352,L2_MB=5.50,peak_bw_GBs=616.0,mem_GB=11.35
+PROBE,stream_bw_GBs,501.0,eff=0.81
+PROBE,gather,table_MB=0.25,useful_GBs=457.8,ns_per_elem=0.0262
+PROBE,gather,table_MB=1.00,useful_GBs=437.4,ns_per_elem=0.0274
+PROBE,gather,table_MB=4.00,useful_GBs=370.9,ns_per_elem=0.0324
+PROBE,gather,table_MB=16.00,useful_GBs=56.5,ns_per_elem=0.2124
+PROBE,gather,table_MB=64.00,useful_GBs=38.8,ns_per_elem=0.3094
+PROBE,gather,table_MB=256.00,useful_GBs=35.8,ns_per_elem=0.3352
+PROBE,gather,table_MB=1024.00,useful_GBs=35.1,ns_per_elem=0.3420
+PROBE,warprows,table_MB=1.00,deg=1,rows=67108864,ns_per_row=0.4163,ns_per_entry=0.4163
+PROBE,warprows,table_MB=1.00,deg=2,rows=33554432,ns_per_row=0.4397,ns_per_entry=0.2198
+PROBE,warprows,table_MB=1.00,deg=4,rows=16777216,ns_per_row=0.4578,ns_per_entry=0.1145
+PROBE,warprows,table_MB=1.00,deg=8,rows=8388608,ns_per_row=0.4892,ns_per_entry=0.0612
+PROBE,warprows,table_MB=1.00,deg=16,rows=4194304,ns_per_row=0.5630,ns_per_entry=0.0352
+PROBE,warprows,table_MB=1.00,deg=32,rows=2097152,ns_per_row=0.8571,ns_per_entry=0.0268
+PROBE,warprows,table_MB=1.00,deg=64,rows=1048576,ns_per_row=1.6050,ns_per_entry=0.0251
+PROBE,warprows,table_MB=1.00,deg=256,rows=262144,ns_per_row=5.8459,ns_per_entry=0.0228
+PROBE,warprows,table_MB=16.00,deg=1,rows=67108864,ns_per_row=0.5027,ns_per_entry=0.5027
+PROBE,warprows,table_MB=16.00,deg=2,rows=33554432,ns_per_row=0.6814,ns_per_entry=0.3407
+PROBE,warprows,table_MB=16.00,deg=4,rows=16777216,ns_per_row=1.0467,ns_per_entry=0.2617
+PROBE,warprows,table_MB=16.00,deg=8,rows=8388608,ns_per_row=1.8242,ns_per_entry=0.2280
+PROBE,warprows,table_MB=16.00,deg=16,rows=4194304,ns_per_row=3.3561,ns_per_entry=0.2098
+PROBE,warprows,table_MB=16.00,deg=32,rows=2097152,ns_per_row=6.1962,ns_per_entry=0.1936
+PROBE,warprows,table_MB=16.00,deg=64,rows=1048576,ns_per_row=12.0540,ns_per_entry=0.1883
+PROBE,warprows,table_MB=16.00,deg=256,rows=262144,ns_per_row=47.0243,ns_per_entry=0.1837
+PROBE,tail,table_MB=1.00,deg=4096,ns_per_step=80.00
+PROBE,tail,table_MB=1.00,deg=32768,ns_per_step=50.31
+PROBE,tail,table_MB=16.00,deg=4096,ns_per_step=79.50
+PROBE,tail,table_MB=16.00,deg=32768,ns_per_step=63.47
+PROBE,hubload,rows=16384,ns_per_step=68.00,base_us=12.54
+PROBE,hubload,rows=65536,ns_per_step=106.69,base_us=36.74
+PROBE,hubload,rows=262144,ns_per_step=340.94,base_us=142.69
+PROBE,launch_sync_us,5.03
+=== swapprobe
+SWAP,plain,4096,17.88
+SWAP,plain,16384,34.69
+SWAP,plain,65536,46.91
+SWAP,plain,262144,120.76
+SWAP,plain,1048576,367.14
+SWAP,plain,4194304,1378.50
+SWAP,plain,16777216,5405.74
+SWAP,plain,67108864,21518.55
+SWAP,plain,268435456,85942.55
+SWAP,chunk,4096,17.82
+SWAP,chunk,16384,34.65
+SWAP,chunk,65536,46.07
+SWAP,chunk,262144,120.87
+SWAP,chunk,1048576,366.79
+SWAP,chunk,4194304,1378.09
+SWAP,chunk,16777216,3493.75
+SWAP,chunk,67108864,11992.57
+SWAP,chunk,268435456,45991.10
+SWAP,peer,4096,17.08
+SWAP,peer,16384,19.41
+SWAP,peer,65536,31.79
+SWAP,peer,262144,59.36
+SWAP,peer,1048576,187.23
+SWAP,peer,4194304,757.63
+SWAP,peer,16777216,3158.17
+SWAP,peer,67108864,12013.49
+SWAP,peer,268435456,47875.80
+=== others_after 

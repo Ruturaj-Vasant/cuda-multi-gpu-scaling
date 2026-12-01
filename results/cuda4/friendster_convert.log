@@ -1,0 +1,2 @@
+read 3612134270 edges, 124836180 vertices in 287.6 s
+wrote /scratch/rvt2018/p4data/friendster.bin: n=124836180 m=3612134270 dangling=59227814 (775.2 s total)

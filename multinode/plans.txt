@@ -1,0 +1,8 @@
+PLAN|rmat20_ef256.bin|cuda3:0,1 cuda2:0,1|0.24809,0.24809,0.25406,0.24976|model 27.7 ms (speed 28.3, even 27.9)
+PLAN|rmat20_ef256.bin|cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1|0.14784,0.14687,0.16821,0.14438,0.25446,0.07000,0.06824|model 43.3 ms (speed 45.6, even 47.0)
+PLAN|rmat20_ef64.bin|cuda3:0,1 cuda2:0,1|0.24787,0.24826,0.25642,0.24744|model 22.5 ms (speed 23.1, even 22.7)
+PLAN|rmat20_ef64.bin|cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1|0.14967,0.13483,0.17691,0.12086,0.26993,0.07488,0.07292|model 39.0 ms (speed 41.2, even 40.4)
+PLAN|rmat22.bin|cuda3:0,1 cuda2:0,1|0.24672,0.25590,0.24860,0.24879|model 82.1 ms (speed 86.0, even 82.5)
+PLAN|rmat22.bin|cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1|0.12505,0.13912,0.14746,0.12559,0.26811,0.09724,0.09743|model 129.9 ms (speed 201.0, even 141.8)
+PLAN|lj.bin|cuda3:0,1 cuda2:0,1|0.44716,0.40009,0.07921,0.07354|model 93.6 ms (speed 146.0, even 152.0)
+PLAN|lj.bin|cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1|0.17966,0.16326,0.14192,0.13723,0.28185,0.05419,0.04189|model 205.2 ms (speed 224.1, even 361.2)

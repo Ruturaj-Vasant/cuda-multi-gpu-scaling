@@ -1,0 +1,4721 @@
+{
+ "summary": {
+  "workloads": 23,
+  "top1": 12,
+  "top1_shares": 18,
+  "top1_setup": 19,
+  "multi_right": 20,
+  "rho_median": 0.9755547888093007,
+  "rho_min": 0.8281309348334928,
+  "rho_multi_median": 0.9610009960038373,
+  "regret_median": 0.0,
+  "regret_max": 0.5461956521739131,
+  "within5": 18,
+  "checked": 348,
+  "check_max_rel": 0.00026152683295532775,
+  "check_worst": {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.0004408846666666667,
+   "committed": 0.000441,
+   "rel": 0.00026152683295532775
+  },
+  "check_missing": 0,
+  "rule_n": 69,
+  "rule_model_agree": 69,
+  "rule_meas_n": 23,
+  "rule_meas_agree": 23
+ },
+ "workloads": [
+  {
+   "wl": "mc|512",
+   "name": "Monte Carlo",
+   "prog": "mc",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1 speed",
+   "chosen": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1 speed",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9936066892961343,
+   "rho_multi": 0.9874910694005741,
+   "regret": 0.0,
+   "best_t": 0.0409683,
+   "chosen_t": 0.0409683,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+    "split": "speed",
+    "gpus": 7,
+    "machines": 4,
+    "S": 109.81322503604548,
+    "need": 1.1666666666666667,
+    "rule_exact": false,
+    "t": 0.0409683,
+    "pred": 0.03726927112429977,
+    "speedup": 3.78126014503897,
+    "pred_speedup": 4.156555664406237
+   }
+  },
+  {
+   "wl": "heat|16384",
+   "name": "Heat 16384\u00b2",
+   "prog": "heat",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 cuda2:0,1 speed",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": false,
+   "top1_setup": false,
+   "rho": 0.8612260857260209,
+   "rho_multi": 0.7490804088299435,
+   "regret": 0.002817319098457949,
+   "best_t": 0.0020232,
+   "chosen_t": 0.0020289,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "speed",
+    "gpus": 4,
+    "machines": 2,
+    "S": 3.559537581410347,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0020232,
+    "pred": 0.002147063859479954,
+    "speedup": 1.9362396204033216,
+    "pred_speedup": 1.8245381862786532
+   }
+  },
+  {
+   "wl": "heat|4096",
+   "name": "Heat 4096\u00b2",
+   "prog": "heat",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 speed",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.8281309348334928,
+   "rho_multi": 0.7373070428758384,
+   "regret": 0.0005892751915144157,
+   "best_t": 0.0001697,
+   "chosen_t": 0.0001698,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "speed",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.38829807458240023,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0005678,
+    "pred": 0.0007104280521409021,
+    "speedup": 0.4395914054244452,
+    "pred_speedup": 0.3513374778034466
+   }
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "name": "PageRank, 256 edges/vertex",
+   "prog": "pr",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": false,
+   "top1_setup": false,
+   "rho": 0.9168861122270913,
+   "rho_multi": 0.8668140683709956,
+   "regret": 0.39115766438332744,
+   "best_t": 0.0175474,
+   "chosen_t": 0.0244112,
+   "multi_right": false,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda5:0",
+    "split": "speed",
+    "gpus": 3,
+    "machines": 2,
+    "S": 0.7745036118093982,
+    "need": 1.5,
+    "rule_exact": false,
+    "t": 0.0341013,
+    "pred": 0.030665698612778867,
+    "speedup": 0.514566893344242,
+    "pred_speedup": 0.5722158892113982
+   }
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "name": "PageRank, 64 edges/vertex",
+   "prog": "pr",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": false,
+   "top1_setup": false,
+   "rho": 0.9755547888093007,
+   "rho_multi": 0.9610009960038373,
+   "regret": 0.4727824267782428,
+   "best_t": 0.00478,
+   "chosen_t": 0.007039900000000001,
+   "multi_right": false,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda5:0",
+    "split": "speed",
+    "gpus": 3,
+    "machines": 2,
+    "S": 0.21210153902878442,
+    "need": 1.5,
+    "rule_exact": false,
+    "t": 0.0242524,
+    "pred": 0.024849834634364278,
+    "speedup": 0.19709389586185286,
+    "pred_speedup": 0.19235540478767799
+   }
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "name": "PageRank, R-MAT 16 edges/vertex",
+   "prog": "pr",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda5:0 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9966153393772732,
+   "rho_multi": 0.9933777523776266,
+   "regret": 0.0,
+   "best_t": 0.0042068,
+   "chosen_t": 0.0042068,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.18119741511568946,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0833186,
+    "pred": 0.08249012875867913,
+    "speedup": 0.050490526725125,
+    "pred_speedup": 0.05099761708830386
+   }
+  },
+  {
+   "wl": "pr|lj.bin",
+   "name": "PageRank, LiveJournal",
+   "prog": "pr",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda5:0 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9981196644178427,
+   "rho_multi": 0.9963210938661529,
+   "regret": 0.0,
+   "best_t": 0.0030927,
+   "chosen_t": 0.0030927,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda5:0",
+    "split": "even",
+    "gpus": 3,
+    "machines": 2,
+    "S": 0.02417523870641306,
+    "need": 1.5,
+    "rule_exact": false,
+    "t": 0.12651890000000002,
+    "pred": 0.13087695157600676,
+    "speedup": 0.024444569151328373,
+    "pred_speedup": 0.023630593185110328
+   }
+  },
+  {
+   "wl": "train|96x8192",
+   "name": "Training, H = 96, global batch 8,192",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": false,
+   "top1_setup": false,
+   "rho": 0.9770591138498701,
+   "rho_multi": 0.9639443374923635,
+   "regret": 0.5461956521739131,
+   "best_t": 0.00047840000000000003,
+   "chosen_t": 0.0007397,
+   "multi_right": false,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.16054617573481808,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0048043,
+    "pred": 0.004865160087372831,
+    "speedup": 0.09957746185708637,
+    "pred_speedup": 0.09833181054856806
+   }
+  },
+  {
+   "wl": "train|480x8192",
+   "name": "Training, H = 480, global batch 8,192",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda5:0 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9514855881601892,
+   "rho_multi": 0.9050775077218376,
+   "regret": 0.0,
+   "best_t": 0.0012366,
+   "chosen_t": 0.0012366,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.0967482842904483,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.019939900000000003,
+    "pred": 0.02013031707839617,
+    "speedup": 0.06201635915927361,
+    "pred_speedup": 0.06142973283451742
+   }
+  },
+  {
+   "wl": "train|2400x8192",
+   "name": "Training, H = 2400, global batch 8,192",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda5:0 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9755547888093007,
+   "rho_multi": 0.9521709715382585,
+   "regret": 0.0,
+   "best_t": 0.0054698,
+   "chosen_t": 0.0054698,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0 cuda5:0",
+    "split": "speed",
+    "gpus": 2,
+    "machines": 2,
+    "S": 0.0592512568226759,
+    "need": 2.0,
+    "rule_exact": false,
+    "t": 0.0932227,
+    "pred": 0.09566429979599483,
+    "speedup": 0.05867455029729884,
+    "pred_speedup": 0.05717702436190312
+   }
+  },
+  {
+   "wl": "train|12288x8192",
+   "name": "Training, H = 12288, global batch 8,192",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda5:0 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9755547888093007,
+   "rho_multi": 0.9521709715382585,
+   "regret": 0.0,
+   "best_t": 0.0270575,
+   "chosen_t": 0.0270575,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0 cuda5:0",
+    "split": "speed",
+    "gpus": 2,
+    "machines": 2,
+    "S": 0.05771905429909649,
+    "need": 2.0,
+    "rule_exact": false,
+    "t": 0.4675103,
+    "pred": 0.4851400047507091,
+    "speedup": 0.05787573022455335,
+    "pred_speedup": 0.055772559951850584
+   }
+  },
+  {
+   "wl": "train|61440x8192",
+   "name": "Training, H = 61440, global batch 8,192",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda5:0 even",
+   "chosen": "cuda5:0 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9785634388904396,
+   "rho_multi": 0.958057654515311,
+   "regret": 0.0,
+   "best_t": 0.1382031,
+   "chosen_t": 0.1382031,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0 cuda5:0",
+    "split": "speed",
+    "gpus": 2,
+    "machines": 2,
+    "S": 0.059057763230515974,
+    "need": 2.0,
+    "rule_exact": false,
+    "t": 2.3296623,
+    "pred": 2.4225109176500164,
+    "speedup": 0.059323233242861,
+    "pred_speedup": 0.05704952617264794
+   }
+  },
+  {
+   "wl": "train|480x32768",
+   "name": "Training, H = 480, global batch 32,768",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 even",
+   "chosen": "cuda3:0,1 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9875893891338564,
+   "rho_multi": 0.9757177034464688,
+   "regret": 0.0,
+   "best_t": 0.0044738,
+   "chosen_t": 0.0044738,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.38414895347514966,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0213343,
+    "pred": 0.02180469207839617,
+    "speedup": 0.22993020628752764,
+    "pred_speedup": 0.22496992768176777
+   }
+  },
+  {
+   "wl": "train|2400x32768",
+   "name": "Training, H = 2400, global batch 32,768",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 speed",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9966153393772732,
+   "rho_multi": 0.9933777523776266,
+   "regret": 0.0005306114573484511,
+   "best_t": 0.0207308,
+   "chosen_t": 0.0207418,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "speed",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.3656347297667993,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.101512,
+    "pred": 0.10291160537999183,
+    "speedup": 0.2180431870123729,
+    "pred_speedup": 0.2150777836792284
+   }
+  },
+  {
+   "wl": "train|480x131072",
+   "name": "Training, H = 480, global batch 131,072",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 speed",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9951110143367037,
+   "rho_multi": 0.9933777523776266,
+   "regret": 0.0541738236477296,
+   "best_t": 0.0156607,
+   "chosen_t": 0.0165091,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "speed",
+    "gpus": 4,
+    "machines": 2,
+    "S": 1.5291630820720141,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.027435300000000003,
+    "pred": 0.027681456631184667,
+    "speedup": 0.7378997131432861,
+    "pred_speedup": 0.7313379591879376
+   }
+  },
+  {
+   "wl": "train|2400x131072",
+   "name": "Training, H = 2400, global batch 131,072",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 speed",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9936066892961343,
+   "rho_multi": 0.9904344108891003,
+   "regret": 0.0048214043188918865,
+   "best_t": 0.0721574,
+   "chosen_t": 0.07250530000000001,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 1.460483183348207,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.1282242,
+    "pred": 0.13113057703351286,
+    "speedup": 0.6949179640036748,
+    "pred_speedup": 0.6795158079509365
+   }
+  },
+  {
+   "wl": "train|480x524288",
+   "name": "Training, H = 480, global batch 524,288",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 cuda2:0,1 cuda5:0 speed",
+   "chosen": "cuda3:0,1 cuda2:0,1 cuda5:0 speed",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.997367501897558,
+   "rho_multi": 0.9948494231218896,
+   "regret": 0.0,
+   "best_t": 0.050561,
+   "chosen_t": 0.050561,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+    "split": "speed",
+    "gpus": 5,
+    "machines": 3,
+    "S": 3.0852828978288183,
+    "need": 1.25,
+    "rule_exact": false,
+    "t": 0.050561,
+    "pred": 0.04970738755017592,
+    "speedup": 1.6151935286090071,
+    "pred_speedup": 1.6429308403617964
+   }
+  },
+  {
+   "wl": "train|2400x524288",
+   "name": "Training, H = 2400, global batch 524,288",
+   "prog": "train",
+   "n": 20,
+   "nmulti": 16,
+   "best": "cuda3:0,1 cuda2:0,1 cuda5:0 speed",
+   "chosen": "cuda3:0,1 cuda2:0,1 cuda5:0 speed",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9830764140121478,
+   "rho_multi": 0.9668876789808898,
+   "regret": 0.0,
+   "best_t": 0.22374950000000002,
+   "chosen_t": 0.22374950000000002,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+    "split": "speed",
+    "gpus": 5,
+    "machines": 3,
+    "S": 2.8949876124762066,
+    "need": 1.25,
+    "rule_exact": false,
+    "t": 0.22374950000000002,
+    "pred": 0.22640507760833437,
+    "speedup": 1.6150404805373868,
+    "pred_speedup": 1.5960971539036612
+   }
+  },
+  {
+   "wl": "nbody|16384",
+   "name": "n-body, 16,384 bodies",
+   "prog": "nbody",
+   "n": 16,
+   "nmulti": 12,
+   "best": "cuda3:0,1 even",
+   "chosen": "cuda3:0,1 even",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9668876789808898,
+   "rho_multi": 0.9211923058649254,
+   "regret": 0.0,
+   "best_t": 0.000432,
+   "chosen_t": 0.000432,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "speed",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.4640045414986123,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0016211,
+    "pred": 0.0018686526743077062,
+    "speedup": 0.2714823268151255,
+    "pred_speedup": 0.23551728261275048
+   }
+  },
+  {
+   "wl": "nbody|32768",
+   "name": "n-body, 32,768 bodies",
+   "prog": "nbody",
+   "n": 16,
+   "nmulti": 12,
+   "best": "cuda3:0,1 speed",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9727743619579423,
+   "rho_multi": 0.9422080999150758,
+   "regret": 0.0023863094020593056,
+   "best_t": 0.0014666999999999998,
+   "chosen_t": 0.0014702,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 0.9740108113705912,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0033712,
+    "pred": 0.0036256448058523505,
+    "speedup": 0.5112422876127195,
+    "pred_speedup": 0.475363719363244
+   }
+  },
+  {
+   "wl": "nbody|65536",
+   "name": "n-body, 65,536 bodies",
+   "prog": "nbody",
+   "n": 16,
+   "nmulti": 12,
+   "best": "cuda3:0,1 speed",
+   "chosen": "cuda3:0,1 even",
+   "top1": false,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.969831020469416,
+   "rho_multi": 0.9982502173821435,
+   "regret": 0.003687550969755149,
+   "best_t": 0.0056406,
+   "chosen_t": 0.0056614000000000005,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 2.288371783850871,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.0078245,
+    "pred": 0.008525886488910592,
+    "speedup": 0.8543676912262764,
+    "pred_speedup": 0.7840826884916908
+   }
+  },
+  {
+   "wl": "nbody|131072",
+   "name": "n-body, 131,072 bodies",
+   "prog": "nbody",
+   "n": 16,
+   "nmulti": 12,
+   "best": "cuda3:0,1 cuda2:0,1 even",
+   "chosen": "cuda3:0,1 cuda2:0,1 speed",
+   "top1": false,
+   "top1_shares": false,
+   "top1_setup": true,
+   "rho": 0.8506256901841011,
+   "rho_multi": 0.756568585805414,
+   "regret": 0.11044450762960878,
+   "best_t": 0.021102,
+   "chosen_t": 0.0234326,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "split": "even",
+    "gpus": 4,
+    "machines": 2,
+    "S": 4.78127327106775,
+    "need": 1.3333333333333333,
+    "rule_exact": false,
+    "t": 0.021102,
+    "pred": 0.022494694855027076,
+    "speedup": 1.259103402521088,
+    "pred_speedup": 1.1811496075512344
+   }
+  },
+  {
+   "wl": "nbody|262144",
+   "name": "n-body, 262,144 bodies",
+   "prog": "nbody",
+   "n": 16,
+   "nmulti": 12,
+   "best": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1 speed",
+   "chosen": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1 speed",
+   "top1": true,
+   "top1_shares": true,
+   "top1_setup": true,
+   "rho": 0.9448126178169425,
+   "rho_multi": 0.8896686147896998,
+   "regret": 0.0,
+   "best_t": 0.0647294,
+   "chosen_t": 0.0647294,
+   "multi_right": true,
+   "best_multi_machine": {
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+    "split": "speed",
+    "gpus": 7,
+    "machines": 4,
+    "S": 2.937442339450962,
+    "need": 1.1666666666666667,
+    "rule_exact": false,
+    "t": 0.0647294,
+    "pred": 0.062210767900405334,
+    "speedup": 1.565488016264634,
+    "pred_speedup": 1.6288675324218234
+   }
+  }
+ ],
+ "checks": [
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.10573205000000001,
+   "committed": 0.10573205000000001,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.10573205000000001,
+   "committed": 0.10573205000000001,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.10620227812279412,
+   "committed": 0.10620227812279412,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.08988190712891872,
+   "committed": 0.08988190712891872,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.07095826145612745,
+   "committed": 0.07095826145612745,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.06331131254964709,
+   "committed": 0.06331131254964709,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.055942078122794114,
+   "committed": 0.055942078122794114,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.054607826980003556,
+   "committed": 0.054607826980003556,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.17029615936838233,
+   "committed": 0.17029615936838233,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.05964737732977588,
+   "committed": 0.05964737732977588,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.04531793624558822,
+   "committed": 0.04531793624558822,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.041058021435893634,
+   "committed": 0.041058021435893634,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.11353077291225488,
+   "committed": 0.11353077291225488,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.047599576721628234,
+   "committed": 0.047599576721628234,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.09791667008266804,
+   "committed": 0.09791667008266804,
+   "rel": 0.0
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.03726927112429977,
+   "committed": 0.03726927112429977,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.0020005453333333334,
+   "committed": 0.0020005453333333334,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.0020005453333333334,
+   "committed": 0.0020005453333333334,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.0034054908768920023,
+   "committed": 0.0034054908768920023,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.0031939491093853248,
+   "committed": 0.0031939491093853248,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.002665069543558669,
+   "committed": 0.002665069543558669,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.0024825175279650645,
+   "committed": 0.0024825175279650645,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.0022241362102253357,
+   "committed": 0.0022241362102253357,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.002147063859479954,
+   "committed": 0.002147063859479954,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.004578381753784005,
+   "committed": 0.004578381753784005,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.0033793527133405537,
+   "committed": 0.0033793527133405537,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.003097947087117338,
+   "committed": 0.003097947087117338,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.0030149540804324288,
+   "committed": 0.0030149540804324288,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.0037998937537840043,
+   "committed": 0.0037998937537840043,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.003022255524335773,
+   "committed": 0.003022255524335773,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.003565512801403052,
+   "committed": 0.003565512801403052,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.0028882141552100484,
+   "committed": 0.0028882141552100484,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.00015026133333333332,
+   "committed": 0.00015026133333333332,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.00015026133333333332,
+   "committed": 0.00015026133333333332,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.000774443811318582,
+   "committed": 0.000774443811318582,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.0007564433501621435,
+   "committed": 0.0007564433501621435,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.0007475384779852487,
+   "committed": 0.0007475384779852487,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.0007321266936268584,
+   "committed": 0.0007321266936268584,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.0007104280521409021,
+   "committed": 0.0007104280521409021,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.001398537622637164,
+   "committed": 0.001398537622637164,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.0013173157517525037,
+   "committed": 0.0013173157517525037,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.0013229889559704974,
+   "committed": 0.0013229889559704974,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.0013157954798335334,
+   "committed": 0.0013157954798335334,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.0013693822893038308,
+   "committed": 0.0013693822893038308,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.001316204464933783,
+   "committed": 0.001316204464933783,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.0013537775273990689,
+   "committed": 0.0013537775273990689,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.0013077178387822066,
+   "committed": 0.0013077178387822066,
+   "rel": 0.0
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.0007166051446519153,
+   "committed": 0.0007166051446519153,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.014572399333333333,
+   "committed": 0.014572399333333333,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.014572399333333333,
+   "committed": 0.014572399333333333,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.03497681096447595,
+   "committed": 0.03497681096447595,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.035858309508820116,
+   "committed": 0.035858309508820116,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.03630085639555678,
+   "committed": 0.03630085639555678,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.030665698612778867,
+   "committed": 0.030665698612778867,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.02786826729780928,
+   "committed": 0.02786826729780928,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.028316974509220962,
+   "committed": 0.028316974509220962,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.0495954148650538,
+   "committed": 0.0495954148650538,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.05449216148963327,
+   "committed": 0.05449216148963327,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.039225414144124546,
+   "committed": 0.039225414144124546,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.03620844665175161,
+   "committed": 0.03620844665175161,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.03966422927895789,
+   "committed": 0.03966422927895789,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.041498114751261105,
+   "committed": 0.041498114751261105,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.046993534231146196,
+   "committed": 0.046993534231146196,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.04555913938515608,
+   "committed": 0.04555913938515608,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.004285449333333334,
+   "committed": 0.004285449333333334,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.004285449333333334,
+   "committed": 0.004285449333333334,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.024689860964475948,
+   "committed": 0.024689860964475948,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.02808620723948653,
+   "committed": 0.02808620723948653,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.02944285281197397,
+   "committed": 0.02944285281197397,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.024849834634364278,
+   "committed": 0.024849834634364278,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.02272480529780928,
+   "committed": 0.02272480529780928,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.023090994180465407,
+   "committed": 0.023090994180465407,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.0379726908650538,
+   "committed": 0.0379726908650538,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.0506680000171597,
+   "committed": 0.0506680000171597,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.03511202898693801,
+   "committed": 0.03511202898693801,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.03185989031377904,
+   "committed": 0.03185989031377904,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.03191558594462665,
+   "committed": 0.03191558594462665,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.03678654771383429,
+   "committed": 0.03678654771383429,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.04036403888639904,
+   "committed": 0.04036403888639904,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.04124383879728974,
+   "committed": 0.04124383879728974,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.008486991333333334,
+   "committed": 0.008486991333333334,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.008486991333333334,
+   "committed": 0.008486991333333334,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.08559050709201246,
+   "committed": 0.08559050709201246,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.1223452845155639,
+   "committed": 0.1223452845155639,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.10746651333431415,
+   "committed": 0.10746651333431415,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.10037838212650403,
+   "committed": 0.10037838212650403,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.08249012875867913,
+   "committed": 0.08249012875867913,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.08595666172390741,
+   "committed": 0.08595666172390741,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.1286775794953595,
+   "committed": 0.1286775794953595,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.27593834326637284,
+   "committed": 0.27593834326637284,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.12804146187323562,
+   "committed": 0.12804146187323562,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.1491543012900321,
+   "committed": 0.1491543012900321,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.11134878583809452,
+   "committed": 0.11134878583809452,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.13661149362992017,
+   "committed": 0.13661149362992017,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.14182881046546902,
+   "committed": 0.14182881046546902,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.20097303996399332,
+   "committed": 0.20097303996399332,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.006672150666666666,
+   "committed": 0.006672150666666666,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.006672150666666666,
+   "committed": 0.006672150666666666,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.1526102887149665,
+   "committed": 0.1526102887149665,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.1680937319065235,
+   "committed": 0.1680937319065235,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.13087695157600676,
+   "committed": 0.13087695157600676,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.15735084204700753,
+   "committed": 0.15735084204700753,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.15204257904829985,
+   "committed": 0.15204257904829985,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.14601718627124655,
+   "committed": 0.14601718627124655,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.34968463060214694,
+   "committed": 0.34968463060214694,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.2953170344232257,
+   "committed": 0.2953170344232257,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.20960361917203316,
+   "committed": 0.20960361917203316,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.2796554457819439,
+   "committed": 0.2796554457819439,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.2588554758186802,
+   "committed": 0.2588554758186802,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.1949012044747643,
+   "committed": 0.1949012044747643,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.36115719128366935,
+   "committed": 0.36115719128366935,
+   "rel": 0.0
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.2240923221604739,
+   "committed": 0.2240923221604739,
+   "rel": 0.0
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.0004408846666666667,
+   "committed": 0.000441,
+   "rel": 0.00026152683295532775
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.0004408846666666667,
+   "committed": 0.000441,
+   "rel": 0.00026152683295532775
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.004969825420706164,
+   "committed": 0.00497,
+   "rel": 3.512661847793197e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.004887434903956632,
+   "committed": 0.004887,
+   "rel": 8.899201076983942e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.00491171008737283,
+   "committed": 0.004912,
+   "rel": 5.902130031953945e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.0048721921433160665,
+   "committed": 0.004872,
+   "rel": 3.9438283264914276e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.004865160087372831,
+   "committed": 0.004865,
+   "rel": 3.290593480587134e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.0048569265842003636,
+   "committed": 0.004857,
+   "rel": 1.511546214472137e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.008698245797725913,
+   "committed": 0.008698000000000001,
+   "rel": 2.8259108520556353e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.00846081354764189,
+   "committed": 0.008461,
+   "rel": 2.2036681019965698e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.006960883672052663,
+   "committed": 0.006961,
+   "rel": 1.6711384476009172e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.00693691334534299,
+   "committed": 0.0069370000000000005,
+   "rel": 1.2491661670832599e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.00708399033871933,
+   "committed": 0.007084,
+   "rel": 1.363817147104207e-06
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.006957169462872613,
+   "committed": 0.006957,
+   "rel": 2.4358613283537167e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.008581366178678293,
+   "committed": 0.008581,
+   "rel": 4.267319406747738e-05
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.008455818126742686,
+   "committed": 0.008456,
+   "rel": 2.150819031621065e-05
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.0012787806666666667,
+   "committed": 0.001279,
+   "rel": 0.00017148814177736504
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.0012787806666666667,
+   "committed": 0.001279,
+   "rel": 0.00017148814177736504
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.020161186411729502,
+   "committed": 0.020161000000000002,
+   "rel": 9.246154927922134e-06
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.019963252636672757,
+   "committed": 0.019963,
+   "rel": 1.2655245842596585e-05
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.020179100411729503,
+   "committed": 0.020179,
+   "rel": 4.976050820282296e-06
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.02008453180058657,
+   "committed": 0.020085000000000002,
+   "rel": 2.3310899349482384e-05
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.02013031707839617,
+   "committed": 0.02013,
+   "rel": 1.5751534832242342e-05
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.020070289044303375,
+   "committed": 0.02007,
+   "rel": 1.4401808837716246e-05
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.031202789284260922,
+   "committed": 0.031203,
+   "rel": 6.753060253217313e-06
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.030569940079650075,
+   "committed": 0.03057,
+   "rel": 1.9601030397664587e-06
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.026934788993417114,
+   "committed": 0.026935,
+   "rel": 7.833918057809086e-06
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.026836338328204444,
+   "committed": 0.026836,
+   "rel": 1.2607251618890203e-05
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.02722683566008378,
+   "committed": 0.027227,
+   "rel": 6.035917149205261e-06
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.026893697776095172,
+   "committed": 0.026893999999999998,
+   "rel": 1.1237595925694954e-05
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.03104904137949902,
+   "committed": 0.031049,
+   "rel": 1.3327159977816194e-06
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.030715737136113152,
+   "committed": 0.030716,
+   "rel": 8.557881457482708e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.0059842106666666665,
+   "committed": 0.005984,
+   "rel": 3.5204991087445237e-05
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.0059842106666666665,
+   "committed": 0.005984,
+   "rel": 3.5204991087445237e-05
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.0966339413668462,
+   "committed": 0.096634,
+   "rel": 6.06754908205609e-07
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.09566429979599483,
+   "committed": 0.095664,
+   "rel": 3.1338433981176195e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.09686001870017952,
+   "committed": 0.09686,
+   "rel": 1.930640050051835e-07
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.09639420427902795,
+   "committed": 0.09639400000000001,
+   "rel": 2.119208954320939e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.09635875203351285,
+   "committed": 0.096359,
+   "rel": 2.5733609434475113e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.09624424071571074,
+   "committed": 0.096244,
+   "rel": 2.5010983619733196e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.143944906716936,
+   "committed": 0.143945,
+   "rel": 6.480465732927598e-07
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.14124890211631863,
+   "committed": 0.14124899999999999,
+   "rel": 6.929867210070384e-07
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.12672643560023938,
+   "committed": 0.126726,
+   "rel": 3.4373391362141348e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.12642507423265245,
+   "committed": 0.126425,
+   "rel": 5.871675099466955e-07
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.12808732893357272,
+   "committed": 0.12808699999999998,
+   "rel": 2.5680480668643924e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.1266624773985765,
+   "committed": 0.126662,
+   "rel": 3.7690749910002097e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.14351278881217408,
+   "committed": 0.143513,
+   "rel": 1.4715588547709046e-06
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.14209169604205338,
+   "committed": 0.14209200000000002,
+   "rel": 2.1391629834166537e-06
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.029219932666666667,
+   "committed": 0.02922,
+   "rel": 2.304357745841479e-06
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.029219932666666667,
+   "committed": 0.02922,
+   "rel": 2.304357745841479e-06
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.4894713868856972,
+   "committed": 0.489471,
+   "rel": 7.904159740057537e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.4851400047507091,
+   "committed": 0.48514,
+   "rel": 9.79244973997595e-09
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.4911019195523639,
+   "committed": 0.491102,
+   "rel": 1.638104428769438e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.4890324639342481,
+   "committed": 0.48903199999999997,
+   "rel": 9.486787124757257e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.48866879455236384,
+   "committed": 0.488669,
+   "rel": 4.2042289605248584e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.4881372642361958,
+   "committed": 0.488137,
+   "rel": 5.413156467515279e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.7221600889952124,
+   "committed": 0.72216,
+   "rel": 1.2323475750974922e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.7108891922044915,
+   "committed": 0.710889,
+   "rel": 2.703720152208433e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.640440297625374,
+   "committed": 0.6404400000000001,
+   "rel": 4.647201516938537e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.6390853454692347,
+   "committed": 0.639085,
+   "rel": 5.405685232773294e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.6459143876253741,
+   "committed": 0.645914,
+   "rel": 6.001191708016052e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.6400297678528762,
+   "committed": 0.64003,
+   "rel": 3.6271287873201885e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.7213258180904505,
+   "committed": 0.721326,
+   "rel": 2.521877063843547e-07
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.7154140019084932,
+   "committed": 0.715414,
+   "rel": 2.667676746170855e-09
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.14460432066666667,
+   "committed": 0.144604,
+   "rel": 2.2175504597043982e-06
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.14460432066666667,
+   "committed": 0.144604,
+   "rel": 2.2175504597043982e-06
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 2.4420992937366846,
+   "committed": 2.4420990000000002,
+   "rel": 1.2028041629363884e-07
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 2.4225109176500164,
+   "committed": 2.422511,
+   "rel": 3.399364700840124e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 2.4507503477366845,
+   "committed": 2.45075,
+   "rel": 1.4188990493657627e-07
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 2.4414487637337885,
+   "committed": 2.441449,
+   "rel": 9.677294565690886e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 2.438924589403351,
+   "committed": 2.4389250000000002,
+   "rel": 1.6835148641813902e-07
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 2.4362157206677986,
+   "committed": 2.436216,
+   "rel": 1.1465822458145425e-07
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 3.6011449552716934,
+   "committed": 3.6011450000000003,
+   "rel": 1.2420579231786633e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 3.543350953304321,
+   "committed": 3.5433510000000004,
+   "rel": 1.3178395041890667e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 3.1941527387600237,
+   "committed": 3.194153,
+   "rel": 8.178693267080206e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 3.187771248447823,
+   "committed": 3.187771,
+   "rel": 7.793778866727052e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 3.223134122093357,
+   "committed": 3.223134,
+   "rel": 3.788032310048095e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 3.192294011829479,
+   "committed": 3.192294,
+   "rel": 3.70563579821237e-09
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 3.5962758437955027,
+   "committed": 3.596276,
+   "rel": 4.343506931903107e-08
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 3.5657632190957402,
+   "committed": 3.565763,
+   "rel": 6.144428010834702e-08
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.004087930666666666,
+   "committed": 0.0040880000000000005,
+   "rel": 1.69602087412013e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.004087930666666666,
+   "committed": 0.0040880000000000005,
+   "rel": 1.69602087412013e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.022970336411729502,
+   "committed": 0.02297,
+   "rel": 1.4645700021853614e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.02218272061148786,
+   "committed": 0.022183,
+   "rel": 1.2594712714308898e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.022051867078396167,
+   "committed": 0.022052,
+   "rel": 6.027643924877424e-06
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.02167549970581817,
+   "committed": 0.021675,
+   "rel": 2.3054478346828944e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.02180469207839617,
+   "committed": 0.021805,
+   "rel": 1.412160531222284e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.021598038403628877,
+   "committed": 0.021598,
+   "rel": 1.7781104211245236e-06
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.03443558928426092,
+   "committed": 0.034436,
+   "rel": 1.1926929349481696e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.03204671174255368,
+   "committed": 0.032047,
+   "rel": 8.994834035047639e-06
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.028274288993417114,
+   "committed": 0.028274,
+   "rel": 1.0221171999447165e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.027914949459801844,
+   "committed": 0.027915,
+   "rel": 1.810503247545725e-06
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.02938203566008378,
+   "committed": 0.029382000000000002,
+   "rel": 1.2136710836330167e-06
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.028129492487152522,
+   "committed": 0.028129,
+   "rel": 1.75081642619368e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.0328963556652133,
+   "committed": 0.032896,
+   "rel": 1.0811807310995292e-05
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.031640167588077674,
+   "committed": 0.03164,
+   "rel": 5.296715476443836e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.018846960666666666,
+   "committed": 0.018847000000000003,
+   "rel": 2.0869811289125906e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.018846960666666666,
+   "committed": 0.018847000000000003,
+   "rel": 2.0869811289125906e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.10949669136684619,
+   "committed": 0.109497,
+   "rel": 2.818644837865314e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.10577779141791112,
+   "committed": 0.10577800000000001,
+   "rel": 1.9718853532246783e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.10543518536684619,
+   "committed": 0.105435,
+   "rel": 1.758114916317055e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.10365381520018949,
+   "committed": 0.103654,
+   "rel": 1.7828526686081148e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.10327960203351286,
+   "committed": 0.10328,
+   "rel": 3.853277373511155e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.10291160537999183,
+   "committed": 0.102912,
+   "rel": 3.834538325642178e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.157806206716936,
+   "committed": 0.157806,
+   "rel": 1.3099434494900919e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.14778418393574602,
+   "committed": 0.147784,
+   "rel": 1.244625575269609e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.1322631156002394,
+   "committed": 0.13226300000000002,
+   "rel": 8.740179746613563e-07
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.13118741101958578,
+   "committed": 0.13118700000000003,
+   "rel": 3.1330816754326918e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.1373281956002394,
+   "committed": 0.137328,
+   "rel": 1.4243289014892468e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.13203753601457466,
+   "committed": 0.13203800000000002,
+   "rel": 3.514029486617609e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.15143353166931695,
+   "committed": 0.151434,
+   "rel": 3.092638925616953e-06
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.14615617669646588,
+   "committed": 0.146156,
+   "rel": 1.2089580028185054e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.015279680666666668,
+   "committed": 0.01528,
+   "rel": 2.0898778359423886e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.015279680666666668,
+   "committed": 0.01528,
+   "rel": 2.0898778359423886e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.034162086411729506,
+   "committed": 0.034162,
+   "rel": 2.5294692789223916e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.031285736480141234,
+   "committed": 0.031286,
+   "rel": 8.422932262552862e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.029513033745062835,
+   "committed": 0.029513,
+   "rel": 1.1433965654283895e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.028147030340504003,
+   "committed": 0.028147,
+   "rel": 1.0779302948016323e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.02846864207839617,
+   "committed": 0.028469,
+   "rel": 1.25723279297274e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.027681456631184667,
+   "committed": 0.027681,
+   "rel": 1.6496195392790014e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.04689648928426092,
+   "committed": 0.046896,
+   "rel": 1.0433390074116033e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.038020271579315104,
+   "committed": 0.038020000000000005,
+   "rel": 7.143064573833513e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.033605448993417115,
+   "committed": 0.033604999999999996,
+   "rel": 1.3360911088167171e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.03227144165169899,
+   "committed": 0.032271,
+   "rel": 1.368571469706481e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.03768930232675045,
+   "committed": 0.037689,
+   "rel": 8.021617725173513e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.03301961575209881,
+   "committed": 0.03302,
+   "rel": 1.1636823173621913e-05
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.04001686995092759,
+   "committed": 0.040017000000000004,
+   "rel": 3.2498456259411057e-06
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.0353487855776345,
+   "committed": 0.035349,
+   "rel": 6.065867931059898e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.07029441066666667,
+   "committed": 0.070294,
+   "rel": 5.842129721989053e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.07029441066666667,
+   "committed": 0.070294,
+   "rel": 5.842129721989053e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.1609441413668462,
+   "committed": 0.160944,
+   "rel": 8.783604621420693e-07
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.14634530663624326,
+   "committed": 0.146345,
+   "rel": 2.0952970258836245e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.13973348536684618,
+   "committed": 0.139733,
+   "rel": 3.47353056318056e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.13274992977922542,
+   "committed": 0.13275,
+   "rel": 5.289700533150921e-07
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.13113057703351286,
+   "committed": 0.131131,
+   "rel": 3.225526283956448e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.12965672294342173,
+   "committed": 0.12965700000000002,
+   "rel": 2.136842424893537e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.212698406716936,
+   "committed": 0.212698,
+   "rel": 1.912180349616932e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.17397578898225496,
+   "committed": 0.173976,
+   "rel": 1.2129129594029564e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.1545438956002394,
+   "committed": 0.15454400000000001,
+   "rel": 6.755342207842574e-07
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.15030001694459896,
+   "committed": 0.15030000000000002,
+   "rel": 1.127385158561367e-07
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.17392299560023938,
+   "committed": 0.173923,
+   "rel": 2.5297175243466086e-08
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.15354393257511353,
+   "committed": 0.153544,
+   "rel": 4.391242020007624e-07
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.18280050309788837,
+   "committed": 0.182801,
+   "rel": 2.7182680161219608e-06
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.16243514669400183,
+   "committed": 0.162435,
+   "rel": 9.030935563814069e-07
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.06009053066666666,
+   "committed": 0.060091000000000006,
+   "rel": 7.810376484673753e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.06009053066666666,
+   "committed": 0.060091000000000006,
+   "rel": 7.810376484673753e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.0789729364117295,
+   "committed": 0.078973,
+   "rel": 8.051900078909213e-07
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.06773051128425697,
+   "committed": 0.067731,
+   "rel": 7.215540048566282e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.059386933745062834,
+   "committed": 0.059387,
+   "rel": 1.1156471478868113e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.054055988910457674,
+   "committed": 0.054056,
+   "rel": 2.0514914766955883e-07
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.05512634207839617,
+   "committed": 0.055126,
+   "rel": 6.205391215985401e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.052028763265284,
+   "committed": 0.052029000000000006,
+   "rel": 4.550053162688528e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.09671928928426093,
+   "committed": 0.096719,
+   "rel": 2.9909765499880336e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.06192415546073797,
+   "committed": 0.061924,
+   "rel": 2.510508655184651e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.05493160899341712,
+   "committed": 0.054932,
+   "rel": 7.1180110479129866e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.04970738755017592,
+   "committed": 0.049707,
+   "rel": 7.796692134132144e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.07090450232675044,
+   "committed": 0.070905,
+   "rel": 7.0188738390264405e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.05258617042266782,
+   "committed": 0.052586,
+   "rel": 3.2408372536707475e-06
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.06848704137949901,
+   "committed": 0.06848699999999999,
+   "rel": 6.041949425217297e-07
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.050188251991596,
+   "committed": 0.050188,
+   "rel": 5.02095313614781e-06
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.2761168106666666,
+   "committed": 0.276117,
+   "rel": 6.856996613846533e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.2761168106666666,
+   "committed": 0.276117,
+   "rel": 6.856996613846533e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.3667665413668461,
+   "committed": 0.366767,
+   "rel": 1.2504755169118198e-06
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.3102226840646857,
+   "committed": 0.310223,
+   "rel": 1.0184135744717437e-06
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.2769484187001795,
+   "committed": 0.27694799999999997,
+   "rel": 1.5118368053013143e-06
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.24996470748717653,
+   "committed": 0.24996500000000002,
+   "rel": 1.1702151241355097e-06
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.23960715203351285,
+   "committed": 0.23960700000000001,
+   "rel": 6.345119836215218e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.2352821045856267,
+   "committed": 0.23528200000000002,
+   "rel": 4.4451180580828975e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.435746581716936,
+   "committed": 0.435747,
+   "rel": 9.599218445677238e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.27894081361744794,
+   "committed": 0.278941,
+   "rel": 6.681791204776744e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.2413251556002394,
+   "committed": 0.24132499999999998,
+   "rel": 6.447746376814223e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.22640507760833437,
+   "committed": 0.226405,
+   "rel": 3.427854260440455e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "even",
+   "tool": 0.3226217789335727,
+   "committed": 0.322622,
+   "rel": 6.852180797212171e-07
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.23894938324615272,
+   "committed": 0.23894900000000002,
+   "rel": 1.603882638923082e-06
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.3102566030978884,
+   "committed": 0.310257,
+   "rel": 1.2792688371954242e-06
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.2274491208443977,
+   "committed": 0.227449,
+   "rel": 5.313032709342025e-07
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.0004089953333333333,
+   "committed": 0.00040899999999999997,
+   "rel": 1.1409942950235674e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.0004089953333333333,
+   "committed": 0.00040899999999999997,
+   "rel": 1.1409942950235674e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.0020561489643232296,
+   "committed": 0.0020561,
+   "rel": 2.381417403318764e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.00227944378508352,
+   "committed": 0.0022794,
+   "rel": 1.9209039010092965e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.0023194566896100168,
+   "committed": 0.0023195000000000004,
+   "rel": 1.8672295746369194e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.0019546593578828163,
+   "committed": 0.0019547,
+   "rel": 2.0791997331515155e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.0018642989643232297,
+   "committed": 0.0018643000000000002,
+   "rel": 5.555311755056636e-07
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.0018686526743077062,
+   "committed": 0.0018687,
+   "rel": 2.532546277833614e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.0035711679640093403,
+   "committed": 0.0035712,
+   "rel": 8.970651506401417e-06
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.004530381800132562,
+   "committed": 0.0045304,
+   "rel": 4.017276054812946e-06
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.0036633417629569533,
+   "committed": 0.0036633,
+   "rel": 1.1400364958724651e-05
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.0036342180994140866,
+   "committed": 0.0036341999999999998,
+   "rel": 4.980302153567706e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.0014349906666666667,
+   "committed": 0.001435,
+   "rel": 6.504065040657814e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.0014349906666666667,
+   "committed": 0.001435,
+   "rel": 6.504065040657814e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.004259069805852351,
+   "committed": 0.0042591,
+   "rel": 7.089325831599602e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.004495596407049741,
+   "committed": 0.0044956,
+   "rel": 7.99214845303986e-07
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.00457987358876135,
+   "committed": 0.0045799000000000005,
+   "rel": 5.766771905557633e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.0038960290912549273,
+   "committed": 0.003896,
+   "rel": 7.466954550006122e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.0036256448058523505,
+   "committed": 0.0036256,
+   "rel": 1.2358189637629025e-05
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.0036948474212685216,
+   "committed": 0.0036948,
+   "rel": 1.2834596871735826e-05
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.006828976559636356,
+   "committed": 0.006829,
+   "rel": 3.4324738092950113e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.008012253564265454,
+   "committed": 0.0080123,
+   "rel": 5.795556150656189e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.006543470351001495,
+   "committed": 0.0065435,
+   "rel": 4.531061130075287e-06
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.00646379493053506,
+   "committed": 0.0064638000000000004,
+   "rel": 7.842855503925605e-07
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.006608531333333334,
+   "committed": 0.006608500000000001,
+   "rel": 4.741368439642457e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.006608531333333334,
+   "committed": 0.006608500000000001,
+   "rel": 4.741368439642457e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.011786461488910592,
+   "committed": 0.0117865,
+   "rel": 3.2673897600865587e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.011230252739283677,
+   "committed": 0.0112303,
+   "rel": 4.20832180114683e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.0111820280557265,
+   "committed": 0.011182000000000001,
+   "rel": 2.5090079143197386e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.008645845502632142,
+   "committed": 0.0086458,
+   "rel": 5.262975333764075e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.008525886488910592,
+   "committed": 0.0085259,
+   "rel": 1.584711221913615e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.008587968285912647,
+   "committed": 0.008588,
+   "rel": 3.6928373722266983e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.015806368750890386,
+   "committed": 0.0158064,
+   "rel": 1.976990941399137e-06
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.016712693468080773,
+   "committed": 0.0167127,
+   "rel": 3.9083566560904615e-07
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.013709598092531704,
+   "committed": 0.0137096,
+   "rel": 1.3913376728513782e-07
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.012114530652960415,
+   "committed": 0.0121145,
+   "rel": 2.53027037144804e-06
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.02504336266666667,
+   "committed": 0.0250434,
+   "rel": 1.490745399235216e-06
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.02504336266666667,
+   "committed": 0.0250434,
+   "rel": 1.490745399235216e-06
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.034928994855027075,
+   "committed": 0.034929,
+   "rel": 1.472980311056915e-07
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.030290223267370242,
+   "committed": 0.0302902,
+   "rel": 7.681484519572734e-07
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.029777882987660986,
+   "committed": 0.0297779,
+   "rel": 5.713075472701945e-07
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.023256567506558294,
+   "committed": 0.0232566,
+   "rel": 1.3971707689686141e-06
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.022494694855027076,
+   "committed": 0.022494700000000003,
+   "rel": 2.287193395789089e-07
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.022439274647578562,
+   "committed": 0.0224393,
+   "rel": 1.129822295498073e-06
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.038294478133398445,
+   "committed": 0.0382945,
+   "rel": 5.710115436041718e-07
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.036492129563210324,
+   "committed": 0.0364921,
+   "rel": 8.10126310257786e-07
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.03063232233749688,
+   "committed": 0.0306323,
+   "rel": 7.292138324288544e-07
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.025316680706534013,
+   "committed": 0.0253167,
+   "rel": 7.620845524636266e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1",
+   "split": "even",
+   "tool": 0.09910142533333333,
+   "committed": 0.0991014,
+   "rel": 2.5563042815868187e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1",
+   "split": "speed",
+   "tool": 0.09910142533333333,
+   "committed": 0.0991014,
+   "rel": 2.5563042815868187e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "even",
+   "tool": 0.11840246158726003,
+   "committed": 0.11840250000000001,
+   "rel": 3.2442507524876874e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0 cuda5:0",
+   "split": "speed",
+   "tool": 0.09279498108764639,
+   "committed": 0.092795,
+   "rel": 2.0380789500507035e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "even",
+   "tool": 0.09176214685352577,
+   "committed": 0.0917621,
+   "rel": 5.105977933794748e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1 cuda5:0",
+   "split": "speed",
+   "tool": 0.06999042890425496,
+   "committed": 0.0699904,
+   "rel": 4.129745645453653e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "even",
+   "tool": 0.06902651158726004,
+   "committed": 0.0690265,
+   "rel": 1.6786683443292816e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "split": "speed",
+   "tool": 0.06847667918790674,
+   "committed": 0.0684767,
+   "rel": 3.0392955940872213e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "even",
+   "tool": 0.11752559689841456,
+   "committed": 0.1175256,
+   "rel": 2.6390721941105255e-08
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "split": "speed",
+   "tool": 0.0936703491150213,
+   "committed": 0.0936703,
+   "rel": 5.243393188525403e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "even",
+   "tool": 0.08405286007150993,
+   "committed": 0.0840529,
+   "rel": 4.750400054431836e-07
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "split": "speed",
+   "tool": 0.062210767900405334,
+   "committed": 0.062210800000000004,
+   "rel": 5.159810623212024e-07
+  }
+ ],
+ "band": 0.05,
+ "generic": {
+  "mc|512": {
+   "pattern": "none",
+   "bytes": 0.0,
+   "max_rel": 0.0
+  },
+  "heat|16384": {
+   "pattern": "halo",
+   "bytes": 65536,
+   "max_rel": 0.0
+  },
+  "heat|4096": {
+   "pattern": "halo",
+   "bytes": 16384,
+   "max_rel": 0.0
+  },
+  "nbody|65536": {
+   "pattern": "allgather",
+   "bytes": 1048576,
+   "max_rel": 2.1731889035425667e-05
+  },
+  "train|2400x8192": {
+   "pattern": "allreduce",
+   "bytes": 9993664,
+   "max_rel": 0.0002822650789080505
+  }
+ },
+ "rule": [
+  {
+   "wl": "mc|512",
+   "cfg": "cuda4:0,1",
+   "S": Infinity,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda2:0,1",
+   "S": Infinity,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "mc|512",
+   "cfg": "cuda3:0,1",
+   "S": Infinity,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda4:0,1",
+   "S": 235.24725975019118,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda2:0,1",
+   "S": 107.4050471577874,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "heat|16384",
+   "cfg": "cuda3:0,1",
+   "S": 93.61617384654602,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda4:0,1",
+   "S": 25.740992878089653,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda2:0,1",
+   "S": 11.594051110180143,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "heat|4096",
+   "cfg": "cuda3:0,1",
+   "S": 9.803100125680771,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda4:0,1",
+   "S": 366.31922908188733,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda2:0,1",
+   "S": 142.62968397803428,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|rmat20_ef256.bin",
+   "cfg": "cuda3:0,1",
+   "S": 161.3374203893923,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda4:0,1",
+   "S": 102.5774170612529,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda2:0,1",
+   "S": 41.21011905662375,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|rmat20_ef64.bin",
+   "cfg": "cuda3:0,1",
+   "S": 44.6224074550323,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda4:0,1",
+   "S": 47.65668850945396,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda2:0,1",
+   "S": 22.605932615531046,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|rmat22.bin",
+   "cfg": "cuda3:0,1",
+   "S": 20.160682318634567,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda4:0,1",
+   "S": 15.566297773593366,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda2:0,1",
+   "S": 7.2650566659127165,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "pr|lj.bin",
+   "cfg": "cuda3:0,1",
+   "S": 5.874425071672569,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda4:0,1",
+   "S": 25.7043380822795,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda2:0,1",
+   "S": 12.182847766928125,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|96x8192",
+   "cfg": "cuda3:0,1",
+   "S": 11.232891788058268,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda4:0,1",
+   "S": 13.640893663347317,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda2:0,1",
+   "S": 6.984046300150491,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x8192",
+   "cfg": "cuda3:0,1",
+   "S": 5.677351829912587,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda4:0,1",
+   "S": 11.754727795531249,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda2:0,1",
+   "S": 5.7103380702012805,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x8192",
+   "cfg": "cuda3:0,1",
+   "S": 5.185605599707975,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda4:0,1",
+   "S": 10.24640035697802,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda2:0,1",
+   "S": 5.329142270875522,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|12288x8192",
+   "cfg": "cuda3:0,1",
+   "S": 4.852798944075528,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda4:0,1",
+   "S": 10.399133314287816,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda2:0,1",
+   "S": 5.2675144236025,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|61440x8192",
+   "cfg": "cuda3:0,1",
+   "S": 4.782666742298385,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda4:0,1",
+   "S": 52.458094521469064,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda2:0,1",
+   "S": 27.088769972143066,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x32768",
+   "cfg": "cuda3:0,1",
+   "S": 22.54250584355288,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda4:0,1",
+   "S": 45.042939206281105,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda2:0,1",
+   "S": 22.33090886385614,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x32768",
+   "cfg": "cuda3:0,1",
+   "S": 20.630691606201687,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda4:0,1",
+   "S": 202.07986455765106,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda2:0,1",
+   "S": 107.10481973039612,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x131072",
+   "cfg": "cuda3:0,1",
+   "S": 89.73385818577697,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda4:0,1",
+   "S": 176.86774340221967,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda2:0,1",
+   "S": 89.21562702128068,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x131072",
+   "cfg": "cuda3:0,1",
+   "S": 82.4067729313293,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda4:0,1",
+   "S": 800.3171928532549,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda2:0,1",
+   "S": 427.1918326342417,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|480x524288",
+   "cfg": "cuda3:0,1",
+   "S": 358.762527616791,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda4:0,1",
+   "S": 712.5227544171988,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda2:0,1",
+   "S": 349.724465421291,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "train|2400x524288",
+   "cfg": "cuda3:0,1",
+   "S": 329.5502430339863,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda4:0,1",
+   "S": 136.68823242187503,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda2:0,1",
+   "S": 71.52099609375,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|16384",
+   "cfg": "cuda3:0,1",
+   "S": 70.8892822265625,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda4:0,1",
+   "S": 337.6144409179688,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda2:0,1",
+   "S": 138.77105712890625,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|32768",
+   "cfg": "cuda3:0,1",
+   "S": 127.37731933593751,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda4:0,1",
+   "S": 663.4597778320312,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda2:0,1",
+   "S": 274.6353149414063,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|65536",
+   "cfg": "cuda3:0,1",
+   "S": 298.5145568847656,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda4:0,1",
+   "S": 1033.901596069336,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda2:0,1",
+   "S": 548.0873107910156,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|131072",
+   "cfg": "cuda3:0,1",
+   "S": 569.1970825195312,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda4:0,1",
+   "S": 2003.1549453735354,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda2:0,1",
+   "S": 1089.9330139160156,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": null
+  },
+  {
+   "wl": "nbody|262144",
+   "cfg": "cuda3:0,1",
+   "S": 1130.1258087158203,
+   "need": 2.0,
+   "rule_pays": true,
+   "model_pays": true,
+   "meas_pays": true
+  }
+ ],
+ "example": {
+  "cmd": "python3 analysis/rank.py train 2400 --batch 524288",
+  "name": "Training, H = 2400, global batch 524,288",
+  "rows": [
+   {
+    "rank": 1,
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0",
+    "gpus": 5,
+    "machines": 3,
+    "pred": 0.22640507760833437,
+    "speedup": 1.5960971539036612,
+    "verdict": "faster",
+    "meas": 0.22374950000000002
+   },
+   {
+    "rank": 2,
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+    "gpus": 7,
+    "machines": 4,
+    "pred": 0.2274491208443977,
+    "speedup": 1.5887707046676889,
+    "verdict": "faster",
+    "meas": 0.2256465
+   },
+   {
+    "rank": 3,
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0",
+    "gpus": 6,
+    "machines": 4,
+    "pred": 0.234287583558157,
+    "speedup": 1.5423971450467364,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 4,
+    "cfg": "cuda3:0,1 cuda2:0,1",
+    "gpus": 4,
+    "machines": 2,
+    "pred": 0.2352821045856267,
+    "speedup": 1.5358775400127718,
+    "verdict": "faster",
+    "meas": 0.2340853
+   },
+   {
+    "rank": 5,
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0,1",
+    "gpus": 6,
+    "machines": 3,
+    "pred": 0.23894938324615272,
+    "speedup": 1.512305640177116,
+    "verdict": "faster",
+    "meas": 0.23663610000000002
+   },
+   {
+    "rank": 6,
+    "cfg": "cuda3:0,1 cuda2:0 cuda5:0 cuda4:0,1",
+    "gpus": 6,
+    "machines": 4,
+    "pred": 0.242622776413012,
+    "speedup": 1.489408807130524,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 7,
+    "cfg": "cuda3:0 cuda2:0,1 cuda5:0 cuda4:0,1",
+    "gpus": 6,
+    "machines": 4,
+    "pred": 0.24372599003697953,
+    "speedup": 1.482667071924384,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 8,
+    "cfg": "cuda3:0,1 cuda2:0 cuda5:0",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.24786101939768868,
+    "speedup": 1.457931952664961,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 9,
+    "cfg": "cuda3:0,1 cuda5:0 cuda4:0,1",
+    "gpus": 5,
+    "machines": 3,
+    "pred": 0.24833971674397007,
+    "speedup": 1.4551216564870078,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 10,
+    "cfg": "cuda3:0 cuda2:0,1 cuda5:0",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.2494727709217807,
+    "speedup": 1.4485127922570022,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 11,
+    "cfg": "cuda3:0,1 cuda5:0",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.24996470748717653,
+    "speedup": 1.445662084190579,
+    "verdict": "faster",
+    "meas": 0.2490862
+   },
+   {
+    "rank": 12,
+    "cfg": "cuda3:0,1 cuda2:0,1 cuda4:0",
+    "gpus": 5,
+    "machines": 3,
+    "pred": 0.2510916787195733,
+    "speedup": 1.439173539492652,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 13,
+    "cfg": "cuda2:0,1 cuda5:0 cuda4:0,1",
+    "gpus": 5,
+    "machines": 3,
+    "pred": 0.25163181306045246,
+    "speedup": 1.4360843154326643,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 14,
+    "cfg": "cuda3:0,1 cuda2:0 cuda5:0 cuda4:0",
+    "gpus": 5,
+    "machines": 4,
+    "pred": 0.2521953026511388,
+    "speedup": 1.4328756174331871,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 15,
+    "cfg": "cuda3:0 cuda2:0,1 cuda5:0 cuda4:0",
+    "gpus": 5,
+    "machines": 4,
+    "pred": 0.2535168529606238,
+    "speedup": 1.4254062236096277,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 16,
+    "cfg": "cuda2:0,1 cuda5:0",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.2552521019222148,
+    "speedup": 1.4157160598431497,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 17,
+    "cfg": "cuda3:0,1 cuda5:0 cuda4:0",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.2626879860140363,
+    "speedup": 1.3756415186063786,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 18,
+    "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0,1",
+    "gpus": 5,
+    "machines": 4,
+    "pred": 0.26585573887023983,
+    "speedup": 1.3592503270218161,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 19,
+    "cfg": "cuda3:0,1 cuda2:0 cuda4:0,1",
+    "gpus": 5,
+    "machines": 3,
+    "pred": 0.2667570804893209,
+    "speedup": 1.3546575758631703,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 20,
+    "cfg": "cuda2:0,1 cuda5:0 cuda4:0",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.2668021030361324,
+    "speedup": 1.3544289789614636,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 21,
+    "cfg": "cuda3:0 cuda2:0,1 cuda4:0,1",
+    "gpus": 5,
+    "machines": 3,
+    "pred": 0.26890623950523285,
+    "speedup": 1.3438308484953096,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 22,
+    "cfg": "cuda3:0,1",
+    "gpus": 2,
+    "machines": 1,
+    "pred": 0.2761168106666666,
+    "speedup": 1.3087377734354828,
+    "verdict": "faster",
+    "meas": 0.27800349999999996
+   },
+   {
+    "rank": 23,
+    "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+    "gpus": 4,
+    "machines": 4,
+    "pred": 0.27894081361744794,
+    "speedup": 1.2954880833451345,
+    "verdict": "faster",
+    "meas": 0.2751242
+   },
+   {
+    "rank": 24,
+    "cfg": "cuda3:0,1 cuda2:0",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.28053561921101083,
+    "speedup": 1.2881234155445767,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 25,
+    "cfg": "cuda3:0,1 cuda4:0,1",
+    "gpus": 4,
+    "machines": 2,
+    "pred": 0.28163836706625,
+    "speedup": 1.2830798011089022,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 26,
+    "cfg": "cuda3:0 cuda2:0 cuda5:0",
+    "gpus": 3,
+    "machines": 3,
+    "pred": 0.28174197754541386,
+    "speedup": 1.2826079491180964,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 27,
+    "cfg": "cuda3:0 cuda5:0 cuda4:0,1",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.2842037377603826,
+    "speedup": 1.2714980557527822,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 28,
+    "cfg": "cuda3:0 cuda2:0,1",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.28426629155161115,
+    "speedup": 1.2712182581605564,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 29,
+    "cfg": "cuda3:0,1 cuda2:0 cuda4:0",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.2860372579244884,
+    "speedup": 1.263347658350848,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 30,
+    "cfg": "cuda2:0 cuda5:0 cuda4:0,1",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.28691878094626283,
+    "speedup": 1.2594661764845578,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 31,
+    "cfg": "cuda3:0 cuda2:0,1 cuda4:0",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.2888156732512249,
+    "speedup": 1.2511942164775416,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 32,
+    "cfg": "cuda2:0,1 cuda4:0,1",
+    "gpus": 4,
+    "machines": 2,
+    "pred": 0.2893441014048738,
+    "speedup": 1.2489091647123278,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 33,
+    "cfg": "cuda2:0,1",
+    "gpus": 2,
+    "machines": 1,
+    "pred": 0.2929180106666667,
+    "speedup": 1.233671153158362,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 34,
+    "cfg": "cuda3:0 cuda5:0 cuda4:0",
+    "gpus": 3,
+    "machines": 3,
+    "pred": 0.30726237388763644,
+    "speedup": 1.1760779409071036,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 35,
+    "cfg": "cuda3:0 cuda5:0",
+    "gpus": 2,
+    "machines": 2,
+    "pred": 0.3102226840646857,
+    "speedup": 1.1648551784325691,
+    "verdict": "faster",
+    "meas": 0.30837349999999997
+   },
+   {
+    "rank": 36,
+    "cfg": "cuda2:0 cuda5:0 cuda4:0",
+    "gpus": 3,
+    "machines": 3,
+    "pred": 0.3108947117656665,
+    "speedup": 1.1623372361263402,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 37,
+    "cfg": "cuda2:0 cuda5:0",
+    "gpus": 2,
+    "machines": 2,
+    "pred": 0.3153298581008898,
+    "speedup": 1.1459888453835585,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 38,
+    "cfg": "cuda3:0 cuda2:0 cuda4:0,1",
+    "gpus": 4,
+    "machines": 3,
+    "pred": 0.31625696454684504,
+    "speedup": 1.142629382147483,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 39,
+    "cfg": "cuda3:0,1 cuda4:0",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.31688440403249424,
+    "speedup": 1.1403669458057162,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 40,
+    "cfg": "cuda5:0 cuda4:0,1",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.3185731972428318,
+    "speedup": 1.1343217292839318,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 41,
+    "cfg": "cuda2:0,1 cuda4:0",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.32784107507920746,
+    "speedup": 1.1022551091643815,
+    "verdict": "faster",
+    "meas": null
+   },
+   {
+    "rank": 42,
+    "cfg": "cuda3:0 cuda2:0 cuda4:0",
+    "gpus": 3,
+    "machines": 3,
+    "pred": 0.35140896022539947,
+    "speedup": 1.0283303526700485,
+    "verdict": "same",
+    "meas": null
+   },
+   {
+    "rank": 43,
+    "cfg": "cuda5:0",
+    "gpus": 1,
+    "machines": 1,
+    "pred": 0.36136450000000003,
+    "speedup": 1.0,
+    "verdict": "baseline",
+    "meas": 0.36136450000000003
+   },
+   {
+    "rank": 44,
+    "cfg": "cuda5:0 cuda4:0",
+    "gpus": 2,
+    "machines": 2,
+    "pred": 0.369331230534401,
+    "speedup": 0.9784293071482919,
+    "verdict": "same",
+    "meas": null
+   },
+   {
+    "rank": 45,
+    "cfg": "cuda3:0 cuda2:0",
+    "gpus": 2,
+    "machines": 2,
+    "pred": 0.3749176464710739,
+    "speedup": 0.9638503372710158,
+    "verdict": "same",
+    "meas": null
+   },
+   {
+    "rank": 46,
+    "cfg": "cuda3:0 cuda4:0,1",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.3791215346732973,
+    "speedup": 0.9531626851832642,
+    "verdict": "same",
+    "meas": null
+   },
+   {
+    "rank": 47,
+    "cfg": "cuda2:0 cuda4:0,1",
+    "gpus": 3,
+    "machines": 2,
+    "pred": 0.38793013592304476,
+    "speedup": 0.9315195354446125,
+    "verdict": "slower",
+    "meas": null
+   },
+   {
+    "rank": 48,
+    "cfg": "cuda3:0 cuda4:0",
+    "gpus": 2,
+    "machines": 2,
+    "pred": 0.4676301714323205,
+    "speedup": 0.7727570248368798,
+    "verdict": "slower",
+    "meas": null
+   },
+   {
+    "rank": 49,
+    "cfg": "cuda2:0 cuda4:0",
+    "gpus": 2,
+    "machines": 2,
+    "pred": 0.48304164010956807,
+    "speedup": 0.7481021717258826,
+    "verdict": "slower",
+    "meas": null
+   },
+   {
+    "rank": 50,
+    "cfg": "cuda3:0",
+    "gpus": 1,
+    "machines": 1,
+    "pred": 0.5489023999999999,
+    "speedup": 0.6583401712216964,
+    "verdict": "slower",
+    "meas": 0.5489023999999999
+   },
+   {
+    "rank": 51,
+    "cfg": "cuda2:0",
+    "gpus": 1,
+    "machines": 1,
+    "pred": 0.5825048,
+    "speedup": 0.62036312833817,
+    "verdict": "slower",
+    "meas": 0.5825048
+   },
+   {
+    "rank": 52,
+    "cfg": "cuda4:0,1",
+    "gpus": 2,
+    "machines": 1,
+    "pred": 0.5950583606666667,
+    "speedup": 0.6072757293841725,
+    "verdict": "slower",
+    "meas": null
+   },
+   {
+    "rank": 53,
+    "cfg": "cuda4:0",
+    "gpus": 1,
+    "machines": 1,
+    "pred": 1.1867855,
+    "speedup": 0.304490154286516,
+    "verdict": "slower",
+    "meas": 1.1867855
+   }
+  ],
+  "base": "cuda5:0"
+ },
+ "setups": 53,
+ "never_run": 41
+}

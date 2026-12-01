@@ -1,0 +1,6 @@
+alone
+   triad on GPU1: median 7.16 ms (225 GB/s), min 7.13, max 7.22 ms
+noise1
+   triad on GPU1: median 8.36 ms (193 GB/s), min 8.31, max 8.42 ms
+noise2
+   triad on GPU1: median 9.56 ms (168 GB/s), min 9.51, max 9.65 ms

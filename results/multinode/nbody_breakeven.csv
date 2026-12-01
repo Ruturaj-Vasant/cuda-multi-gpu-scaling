@@ -1,0 +1,13 @@
+config,split,gpus,machines,breakeven_bodies,note
+"cuda3:0,1",even,2,1,8427,
+"cuda3:0,1",speed,2,1,8427,
+cuda3:0 cuda5:0,even,2,2,,loses at every calibrated size
+cuda3:0 cuda5:0,speed,2,2,190508,
+"cuda3:0,1 cuda5:0",even,3,2,181010,
+"cuda3:0,1 cuda5:0",speed,3,2,100616,
+"cuda3:0,1 cuda2:0,1",even,4,2,96176,
+"cuda3:0,1 cuda2:0,1",speed,4,2,96219,
+cuda3:0 cuda2:0 cuda5:0 cuda4:0,even,4,4,,loses at every calibrated size
+cuda3:0 cuda2:0 cuda5:0 cuda4:0,speed,4,4,224345,
+"cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",even,7,4,170952,
+"cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",speed,7,4,123811,

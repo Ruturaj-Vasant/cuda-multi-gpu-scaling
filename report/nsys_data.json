@@ -1,0 +1,152 @@
+[
+ {
+  "label": "R-MAT 16 e/v, 1 GPU",
+  "profile": "pr_rmat22_1gpu",
+  "gpus": [
+   {
+    "step_ms": 33.810858,
+    "kernel_ms": 33.78977,
+    "copy_ms": 0.00224,
+    "other_ms": 0.018848
+   }
+  ]
+ },
+ {
+  "label": "R-MAT 16 e/v, 2 GPUs (p2p)",
+  "profile": "pr_rmat22_2gpu_p2p",
+  "gpus": [
+   {
+    "step_ms": 18.695943,
+    "kernel_ms": 17.748576,
+    "copy_ms": 0.900039,
+    "other_ms": 0.047328
+   },
+   {
+    "step_ms": 18.694381,
+    "kernel_ms": 15.537734,
+    "copy_ms": 0.900738,
+    "other_ms": 2.255909
+   }
+  ]
+ },
+ {
+  "label": "R-MAT 16 e/v, 2 GPUs (staged)",
+  "profile": "pr_rmat22_2gpu_plain",
+  "gpus": [
+   {
+    "step_ms": 20.502257,
+    "kernel_ms": 17.758558,
+    "copy_ms": 1.338826,
+    "other_ms": 1.404873
+   },
+   {
+    "step_ms": 20.454415,
+    "kernel_ms": 15.553956,
+    "copy_ms": 1.333571,
+    "other_ms": 3.566888
+   }
+  ]
+ },
+ {
+  "label": "small R-MAT (1 M edges), 2 GPUs",
+  "profile": "pr_rmat16_2gpu_p2p",
+  "gpus": [
+   {
+    "step_ms": 0.312418,
+    "kernel_ms": 0.128641,
+    "copy_ms": 0.015713,
+    "other_ms": 0.168064
+   },
+   {
+    "step_ms": 0.312385,
+    "kernel_ms": 0.247937,
+    "copy_ms": 0.015712,
+    "other_ms": 0.048736
+   }
+  ]
+ },
+ {
+  "label": "256 e/v, 1 GPU",
+  "profile": "pr_ef256_1gpu",
+  "gpus": [
+   {
+    "step_ms": 64.285054,
+    "kernel_ms": 64.26115,
+    "copy_ms": 0.002176,
+    "other_ms": 0.021728
+   }
+  ]
+ },
+ {
+  "label": "256 e/v, 2 GPUs",
+  "profile": "pr_ef256_2gpu_p2p",
+  "gpus": [
+   {
+    "step_ms": 41.881276,
+    "kernel_ms": 27.654769,
+    "copy_ms": 0.229378,
+    "other_ms": 13.997129
+   },
+   {
+    "step_ms": 41.881274,
+    "kernel_ms": 41.601945,
+    "copy_ms": 0.219745,
+    "other_ms": 0.059584
+   }
+  ]
+ },
+ {
+  "label": "LiveJournal, 2 GPUs, 1 machine",
+  "profile": "pr_lj_2gpu_p2p",
+  "gpus": [
+   {
+    "step_ms": 12.713442,
+    "kernel_ms": 7.73446,
+    "copy_ms": 0.343522,
+    "other_ms": 4.63546
+   },
+   {
+    "step_ms": 12.713031,
+    "kernel_ms": 11.023778,
+    "copy_ms": 1.638373,
+    "other_ms": 0.05088
+   }
+  ]
+ },
+ {
+  "label": "LiveJournal, 2 machines, equal edges",
+  "profile": "mn_lj_edge",
+  "gpus": [
+   {
+    "step_ms": 160.50407,
+    "kernel_ms": 7.705692,
+    "copy_ms": 1.593068,
+    "other_ms": 151.20531
+   },
+   {
+    "step_ms": 160.521252,
+    "kernel_ms": 11.007331,
+    "copy_ms": 1.557093,
+    "other_ms": 147.956828
+   }
+  ]
+ },
+ {
+  "label": "LiveJournal, 2 machines, equal vertices",
+  "profile": "mn_lj_vertex",
+  "gpus": [
+   {
+    "step_ms": 106.386252,
+    "kernel_ms": 15.672476,
+    "copy_ms": 1.544909,
+    "other_ms": 89.168867
+   },
+   {
+    "step_ms": 106.093929,
+    "kernel_ms": 3.26766,
+    "copy_ms": 1.544391,
+    "other_ms": 101.281878
+   }
+  ]
+ }
+]

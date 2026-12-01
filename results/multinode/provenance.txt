@@ -1,0 +1,31 @@
+Provenance of the two blind tests: the predictions were committed before any timed multi-GPU run (phase C).
+Taken from the project's git history, which is not part of the submission zip. Times are commit times, in US Eastern (-0500).
+
+Training (mn train; analysis/mn_train.py predict -> results/multinode/train_pred.csv)
+  Prediction commit:
+    af5aa70 2026-11-24 18:31:04 -0500 Training: blind predictions committed before any timed multi-GPU run (D-020)
+    added analysis/mn_train.py, results/multinode/train.txt, results/multinode/train_breakeven.csv,
+    results/multinode/train_pred.csv
+  At that commit, results/multinode/train.txt had 137 lines: 132 phase-B lines (1-GPU calibration),
+  5 check lines, and 0 phase-C lines.
+  The current train.txt starts with those same 137 lines, unchanged. All 529 phase-C lines (RUN,C,...) come after them.
+  First commit that contains phase-C lines:
+    05c1ecc 2026-11-24 20:05:34 -0500 Training results so far: phase C paused at 288 lines (rep 1 done, rep 2 partial; ...)
+  Wall-clock start of the first phase-C run: NOT FOUND in the committed files.
+  The RUN lines carry no timestamps, and the CIMS progress log of mn_train.sh ("train C multi") was not committed.
+
+n-body (mn nbody; analysis/mn_nbody.py predict -> results/multinode/nbody_pred.csv)
+  Prediction commit:
+    10a6edf 2026-11-24 18:38:28 -0500 n-body blind test: 1-GPU calibration and the committed predictions (before any timed multi-GPU run)
+    added results/multinode/nbody.txt, results/multinode/nbody_breakeven.csv, results/multinode/nbody_pred.csv
+    (and changed analysis/mn_nbody.py, the report text and the decision note)
+  At that commit, results/multinode/nbody.txt had 72 lines, all phase B (1-GPU calibration), and 0 phase-C lines.
+  The current nbody.txt starts with those same 72 lines, unchanged. All 180 phase-C lines (RUN,C,...) come after them.
+  First commit that contains phase-C lines:
+    7433909 2026-11-24 23:09:26 -0500 n-body timed runs and the blind comparison; report section 5.9 rebuilt
+  Wall-clock start of the first phase-C run: NOT FOUND in the committed files (same reason as above).
+  analysis/mn_nbody.py predict refuses to run once nbody.txt holds a timed multi-GPU run, so the predictions cannot
+  be regenerated after the fact.
+
+What this shows: when each prediction file was committed, the matching results file held only 1-GPU (and check)
+runs. Every timed multi-GPU line was appended later, and the earlier lines were left unchanged.

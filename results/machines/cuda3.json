@@ -1,0 +1,279 @@
+{
+ "host": "cuda3",
+ "date": "2026-11-25T22:30:09Z",
+ "commit": "ed7d2f8",
+ "raw": "results/machines/cuda3.raw.txt",
+ "others_before": "none",
+ "others_after": "none",
+ "gpus": [
+  {
+   "index": 0,
+   "name": "NVIDIA TITAN V",
+   "compute_capability": "7.0",
+   "memory_MiB": 12288.0,
+   "max_sm_clock_MHz": 1912.0,
+   "max_mem_clock_MHz": 850.0,
+   "pcie_gen": 3.0,
+   "pcie_width": 16.0,
+   "driver": "580.196.07",
+   "sms": 80,
+   "bus_bits": 3072,
+   "cpu_affinity": "0,2,4,6,8,10",
+   "numa_node": 0.0
+  },
+  {
+   "index": 1,
+   "name": "NVIDIA TITAN V",
+   "compute_capability": "7.0",
+   "memory_MiB": 12288.0,
+   "max_sm_clock_MHz": 1912.0,
+   "max_mem_clock_MHz": 850.0,
+   "pcie_gen": 3.0,
+   "pcie_width": 16.0,
+   "driver": "580.196.07",
+   "sms": 80,
+   "bus_bits": 3072,
+   "cpu_affinity": "1,3,5,7,9,11",
+   "numa_node": 1.0
+  }
+ ],
+ "topology": {
+  "gpu_count": 2,
+  "gpu0_gpu1_link": "SYS",
+  "p2p": true,
+  "same_socket": false,
+  "legend": "SYS: through PCIe and the link between CPU sockets; PHB: through one CPU's PCIe host bridge"
+ },
+ "cpu": {
+  "model": "Intel(R) Xeon(R) Gold 5118 CPU @ 2.30GHz",
+  "sockets": 2.0,
+  "cores_per_socket": 12.0,
+  "threads_per_core": 2.0,
+  "numa_nodes": 2.0
+ },
+ "measured": {
+  "devprobe_gpu": 0,
+  "device": {
+   "peak_bw_GBs": 652.8,
+   "l2_MB": 4.5,
+   "stream_GBs": 584.3,
+   "stream_eff": null,
+   "gather_ns_per_elem": {
+    "0.25": 0.0204,
+    "1.00": 0.0243,
+    "4.00": 0.0359,
+    "16.00": 0.1625,
+    "64.00": 0.2424,
+    "256.00": 0.2634,
+    "1024.00": 0.2688
+   },
+   "lone_warp_ns_per_step": {
+    "1.00MB_deg4096": 128.0,
+    "1.00MB_deg32768": 95.0,
+    "16.00MB_deg4096": 128.0,
+    "16.00MB_deg32768": 154.97
+   },
+   "hub_under_load_ns_per_step": {
+    "16384": 104.0,
+    "65536": 182.0,
+    "262144": 358.0
+   },
+   "launch_sync_us": 5.89
+  },
+  "host_link": [
+   {
+    "gpu": 0,
+    "h2d_GBs": 12.32,
+    "d2h_GBs": 12.64,
+    "h2d_latency_us": 6.2
+   },
+   {
+    "gpu": 1,
+    "h2d_GBs": 12.34,
+    "d2h_GBs": 13.14,
+    "h2d_latency_us": 6.1
+   }
+  ],
+  "gpu_to_gpu": {
+   "peer": {
+    "GBs": 5.87,
+    "latency_us": 14.7
+   },
+   "p2p": {
+    "GBs": 5.96,
+    "latency_us": 9.1
+   },
+   "staged": {
+    "GBs": 6.24,
+    "latency_us": 13.2
+   }
+  },
+  "swap_us": {
+   "plain": [
+    [
+     4096,
+     22.19
+    ],
+    [
+     16384,
+     39.97
+    ],
+    [
+     65536,
+     55.11
+    ],
+    [
+     262144,
+     126.61
+    ],
+    [
+     1048576,
+     375.29
+    ],
+    [
+     4194304,
+     1378.91
+    ],
+    [
+     16777216,
+     5367.24
+    ],
+    [
+     67108864,
+     21336.9
+    ],
+    [
+     268435456,
+     85236.58
+    ]
+   ],
+   "chunk": [
+    [
+     4096,
+     21.89
+    ],
+    [
+     16384,
+     32.55
+    ],
+    [
+     65536,
+     55.15
+    ],
+    [
+     262144,
+     126.76
+    ],
+    [
+     1048576,
+     374.98
+    ],
+    [
+     4194304,
+     1378.13
+    ],
+    [
+     16777216,
+     3533.85
+    ],
+    [
+     67108864,
+     12220.42
+    ],
+    [
+     268435456,
+     46958.46
+    ]
+   ],
+   "peer": [
+    [
+     4096,
+     21.82
+    ],
+    [
+     16384,
+     24.91
+    ],
+    [
+     65536,
+     39.94
+    ],
+    [
+     262144,
+     70.82
+    ],
+    [
+     1048576,
+     194.63
+    ],
+    [
+     4194304,
+     789.23
+    ],
+    [
+     16777216,
+     3226.63
+    ],
+    [
+     67108864,
+     12421.76
+    ],
+    [
+     268435456,
+     48908.01
+    ]
+   ],
+   "p2p": [
+    [
+     4096,
+     10.41
+    ],
+    [
+     16384,
+     12.98
+    ],
+    [
+     65536,
+     22.06
+    ],
+    [
+     262144,
+     58.8
+    ],
+    [
+     1048576,
+     205.22
+    ],
+    [
+     4194304,
+     790.97
+    ],
+    [
+     16777216,
+     3133.39
+    ],
+    [
+     67108864,
+     12496.82
+    ],
+    [
+     268435456,
+     49958.12
+    ]
+   ]
+  },
+  "swap_GBs_per_direction_largest": {
+   "plain": 3.15,
+   "chunk": 5.72,
+   "peer": 5.49,
+   "p2p": 5.37
+  }
+ },
+ "network": {
+  "alpha_us": 470.2,
+  "beta_MBs": 111.4,
+  "Mbit_s": 891,
+  "per_host": false,
+  "source": "report/mn_data.json: fit_net of the ring all-gather probe in results/multinode/mn_clean.txt, one fit for all four machines"
+ }
+}

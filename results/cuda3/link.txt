@@ -1,0 +1,14 @@
+GPUs: 2
+  GPU0: NVIDIA TITAN V, sm_70, 80 SMs, 12.6 GB, bus 3072-bit
+  GPU1: NVIDIA TITAN V, sm_70, 80 SMs, 12.6 GB, bus 3072-bit
+
+Host <-> GPU (pinned, 256 MB; latency = 8 B copy)
+  GPU0: H2D 12.32 GB/s, D2H 12.64 GB/s, H2D latency 6.1 us
+  GPU1: H2D 12.32 GB/s, D2H 13.14 GB/s, H2D latency 6.0 us
+
+P2P supported: GPU0->GPU1 YES, GPU1->GPU0 YES
+
+GPU0 -> GPU1, 256 MB
+  cudaMemcpyPeer, P2P NOT enabled (driver path): 5.87 GB/s, latency 14.6 us
+  cudaMemcpyPeer, P2P enabled (direct):          5.95 GB/s, latency 9.1 us
+  staged via pinned host (D2H then H2D):        6.24 GB/s, latency 12.9 us

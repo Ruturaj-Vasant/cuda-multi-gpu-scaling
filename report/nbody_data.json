@@ -1,0 +1,3076 @@
+{
+ "t1": {
+  "8192": {
+   "cuda3": 0.0002076,
+   "cuda2": 0.0002075,
+   "cuda5": 0.0001143,
+   "cuda4": 0.00040100000000000004
+  },
+  "16384": {
+   "cuda3": 0.0007743,
+   "cuda2": 0.0007812,
+   "cuda5": 0.0004401,
+   "cuda4": 0.0014930000000000002
+  },
+  "32768": {
+   "cuda3": 0.0027826,
+   "cuda2": 0.0030315,
+   "cuda5": 0.0017235,
+   "cuda4": 0.0073753
+  },
+  "65536": {
+   "cuda3": 0.0130423,
+   "cuda2": 0.011999000000000001,
+   "cuda5": 0.006685,
+   "cuda4": 0.028987
+  },
+  "131072": {
+   "cuda3": 0.0497372,
+   "cuda2": 0.0478926,
+   "cuda5": 0.026569600000000002,
+   "cuda4": 0.0903437
+  },
+  "262144": {
+   "cuda3": 0.1975038,
+   "cuda2": 0.1904796,
+   "cuda5": 0.10133310000000001,
+   "cuda4": 0.3500767
+  }
+ },
+ "runs": [
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "even",
+   "bodies": 16384,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.000432,
+   "spread": 0.004175365344467616,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0004112,
+   "net": 0.0,
+   "loc": 2.0700000000000002e-05,
+   "pred": 0.00040899999999999997,
+   "pcomp": 0.00039810000000000003,
+   "pnet": 0.0,
+   "ploc": 1.09e-05,
+   "best1": 0.0004401,
+   "speedup": 1.01875,
+   "pred_speedup": 1.076,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    8192,
+    8192
+   ],
+   "machine_comp": [
+    0.00041099999999999996
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "even",
+   "bodies": 32768,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.0014702,
+   "spread": 0.00770857493689891,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0014387000000000002,
+   "net": 0.0,
+   "loc": 3.16e-05,
+   "pred": 0.001435,
+   "pcomp": 0.0014131,
+   "pnet": 0.0,
+   "ploc": 2.18e-05,
+   "best1": 0.0017235,
+   "speedup": 1.1722894844238878,
+   "pred_speedup": 1.201,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    16384,
+    16384
+   ],
+   "machine_comp": [
+    0.0014390000000000002
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "even",
+   "bodies": 65536,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.0056614000000000005,
+   "spread": 0.007059115659530768,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0056081,
+   "net": 0.0,
+   "loc": 5.32e-05,
+   "pred": 0.006608500000000001,
+   "pcomp": 0.0065648,
+   "pnet": 0.0,
+   "ploc": 4.3700000000000005e-05,
+   "best1": 0.006685,
+   "speedup": 1.1808033348641678,
+   "pred_speedup": 1.012,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    32768,
+    32768
+   ],
+   "machine_comp": [
+    0.005608
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "even",
+   "bodies": 131072,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.0276139,
+   "spread": 0.019145603703527962,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.027517399999999997,
+   "net": 0.0,
+   "loc": 9.669999999999999e-05,
+   "pred": 0.0250434,
+   "pcomp": 0.024956,
+   "pnet": 0.0,
+   "ploc": 8.740000000000001e-05,
+   "best1": 0.026569600000000002,
+   "speedup": 0.9621820894549485,
+   "pred_speedup": 1.061,
+   "win": false,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    65536,
+    65536
+   ],
+   "machine_comp": [
+    0.027517
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "even",
+   "bodies": 262144,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.0964041,
+   "spread": 0.04252504036760465,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.09622119999999999,
+   "net": 0.0,
+   "loc": 0.0001821,
+   "pred": 0.0991014,
+   "pcomp": 0.09892669999999999,
+   "pnet": 0.0,
+   "ploc": 0.00017480000000000002,
+   "best1": 0.10133310000000001,
+   "speedup": 1.0511285308404934,
+   "pred_speedup": 1.023,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    131072,
+    131072
+   ],
+   "machine_comp": [
+    0.096221
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "speed",
+   "bodies": 16384,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.0004322,
+   "spread": 0.0023158869847150765,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0004111,
+   "net": 0.0,
+   "loc": 2.09e-05,
+   "pred": 0.00040899999999999997,
+   "pcomp": 0.00039810000000000003,
+   "pnet": 0.0,
+   "ploc": 1.09e-05,
+   "best1": 0.0004401,
+   "speedup": 1.0182785747339196,
+   "pred_speedup": 1.076,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    8192,
+    8192
+   ],
+   "machine_comp": [
+    0.00041099999999999996
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "speed",
+   "bodies": 32768,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.0014666999999999998,
+   "spread": 0.0017047391749063178,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0014351000000000001,
+   "net": 0.0,
+   "loc": 3.13e-05,
+   "pred": 0.001435,
+   "pcomp": 0.0014131,
+   "pnet": 0.0,
+   "ploc": 2.18e-05,
+   "best1": 0.0017235,
+   "speedup": 1.1750869298425037,
+   "pred_speedup": 1.201,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    16384,
+    16384
+   ],
+   "machine_comp": [
+    0.001435
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "speed",
+   "bodies": 65536,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.0056406,
+   "spread": 0.0014544938538767125,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0055873,
+   "net": 0.0,
+   "loc": 5.31e-05,
+   "pred": 0.006608500000000001,
+   "pcomp": 0.0065648,
+   "pnet": 0.0,
+   "ploc": 4.3700000000000005e-05,
+   "best1": 0.006685,
+   "speedup": 1.1851576073467363,
+   "pred_speedup": 1.012,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    32768,
+    32768
+   ],
+   "machine_comp": [
+    0.005587
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "speed",
+   "bodies": 131072,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.027384699999999998,
+   "spread": 0.008342629511407622,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0272881,
+   "net": 0.0,
+   "loc": 9.66e-05,
+   "pred": 0.0250434,
+   "pcomp": 0.024956,
+   "pnet": 0.0,
+   "ploc": 8.740000000000001e-05,
+   "best1": 0.026569600000000002,
+   "speedup": 0.970235204329425,
+   "pred_speedup": 1.061,
+   "win": false,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    65536,
+    65536
+   ],
+   "machine_comp": [
+    0.027288
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "speed",
+   "bodies": 262144,
+   "gpus": 2,
+   "machines": 1,
+   "t": 0.1004709,
+   "spread": 0.027713562946063232,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.10028730000000001,
+   "net": 0.0,
+   "loc": 0.0001834,
+   "pred": 0.0991014,
+   "pcomp": 0.09892669999999999,
+   "pnet": 0.0,
+   "ploc": 0.00017480000000000002,
+   "best1": 0.10133310000000001,
+   "speedup": 1.0085815892960053,
+   "pred_speedup": 1.023,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3"
+   ],
+   "gpu_bodies": [
+    131072,
+    131072
+   ],
+   "machine_comp": [
+    0.10028700000000002
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 16384,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0020859000000000003,
+   "spread": 0.008320908085229206,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.00041180000000000003,
+   "net": 0.0016543,
+   "loc": 2.09e-05,
+   "pred": 0.0020561,
+   "pcomp": 0.00039810000000000003,
+   "pnet": 0.0016472000000000001,
+   "ploc": 1.09e-05,
+   "best1": 0.0004401,
+   "speedup": 0.21098806270674528,
+   "pred_speedup": 0.214,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    8192,
+    8192
+   ],
+   "machine_comp": [
+    0.000412,
+    0.000254
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 32768,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.004079,
+   "spread": 0.01372844880896452,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.001436,
+   "net": 0.0026121,
+   "loc": 3.16e-05,
+   "pred": 0.0042591,
+   "pcomp": 0.0014131,
+   "pnet": 0.0028241,
+   "ploc": 2.18e-05,
+   "best1": 0.0017235,
+   "speedup": 0.4225300318705565,
+   "pred_speedup": 0.405,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    16384,
+    16384
+   ],
+   "machine_comp": [
+    0.001436,
+    0.0009050000000000001
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 65536,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0097963,
+   "spread": 0.018740399385560585,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0055877,
+   "net": 0.004153400000000001,
+   "loc": 5.67e-05,
+   "pred": 0.0117865,
+   "pcomp": 0.0065648,
+   "pnet": 0.0051779,
+   "ploc": 4.3700000000000005e-05,
+   "best1": 0.006685,
+   "speedup": 0.6824004981472597,
+   "pred_speedup": 0.567,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    32768,
+    32768
+   ],
+   "machine_comp": [
+    0.005588,
+    0.003506
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 131072,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0303907,
+   "spread": 0.006714385463306028,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0272912,
+   "net": 0.0030309,
+   "loc": 9.94e-05,
+   "pred": 0.034929,
+   "pcomp": 0.024956,
+   "pnet": 0.0098856,
+   "ploc": 8.740000000000001e-05,
+   "best1": 0.026569600000000002,
+   "speedup": 0.8742674568206722,
+   "pred_speedup": 0.761,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    65536,
+    65536
+   ],
+   "machine_comp": [
+    0.027291,
+    0.013722
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 262144,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0987156,
+   "spread": 0.012577054603613656,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0975611,
+   "net": 0.0009143,
+   "loc": 0.0001905,
+   "pred": 0.11840250000000001,
+   "pcomp": 0.09892669999999999,
+   "pnet": 0.019301,
+   "ploc": 0.00017480000000000002,
+   "best1": 0.10133310000000001,
+   "speedup": 1.0265155659287895,
+   "pred_speedup": 0.856,
+   "win": true,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    131072,
+    131072
+   ],
+   "machine_comp": [
+    0.09756100000000001,
+    0.052725
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 16384,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0020765,
+   "spread": 0.010818940423054452,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0003388,
+   "net": 0.0017366999999999999,
+   "loc": 2.42e-05,
+   "pred": 0.0022794,
+   "pcomp": 0.0002945,
+   "pnet": 0.001971,
+   "ploc": 1.3899999999999999e-05,
+   "best1": 0.0004401,
+   "speedup": 0.21194317360943898,
+   "pred_speedup": 0.193,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    5937,
+    10447
+   ],
+   "machine_comp": [
+    0.000316,
+    0.00033900000000000005
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 32768,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0040216,
+   "spread": 0.027451078524598344,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0011101000000000001,
+   "net": 0.0028737,
+   "loc": 3.7699999999999995e-05,
+   "pred": 0.0044956,
+   "pcomp": 0.0010913,
+   "pnet": 0.0033773,
+   "ploc": 2.7e-05,
+   "best1": 0.0017235,
+   "speedup": 0.4285607718321066,
+   "pred_speedup": 0.383,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    12528,
+    20240
+   ],
+   "machine_comp": [
+    0.00111,
+    0.001093
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 65536,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0094462,
+   "spread": 0.0032347357592084985,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.004531500000000001,
+   "net": 0.0054071,
+   "loc": 6.890000000000001e-05,
+   "pred": 0.0112303,
+   "pcomp": 0.0044774,
+   "pnet": 0.0066951,
+   "ploc": 5.7799999999999995e-05,
+   "best1": 0.006685,
+   "speedup": 0.7076919819610001,
+   "pred_speedup": 0.595,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    22173,
+    43363
+   ],
+   "machine_comp": [
+    0.0039700000000000004,
+    0.0045320000000000004
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 131072,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0262879,
+   "spread": 0.016179787368930686,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0167997,
+   "net": 0.0095161,
+   "loc": 0.00013000000000000002,
+   "pred": 0.0302902,
+   "pcomp": 0.0174321,
+   "pnet": 0.012744199999999999,
+   "ploc": 0.0001139,
+   "best1": 0.026569600000000002,
+   "speedup": 1.010715956770986,
+   "pred_speedup": 0.877,
+   "win": true,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    45659,
+    85413
+   ],
+   "machine_comp": [
+    0.016503,
+    0.016723
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 262144,
+   "gpus": 2,
+   "machines": 2,
+   "t": 0.0863097,
+   "spread": 0.020915971699112627,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.067645,
+   "net": 0.0184146,
+   "loc": 0.0002505,
+   "pred": 0.092795,
+   "pcomp": 0.0672029,
+   "pnet": 0.0253611,
+   "ploc": 0.000231,
+   "best1": 0.10133310000000001,
+   "speedup": 1.1740638653592819,
+   "pred_speedup": 1.092,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    88845,
+    173299
+   ],
+   "machine_comp": [
+    0.067645,
+    0.066089
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 16384,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.0019587000000000003,
+   "spread": 0.020156947222649824,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.00029,
+   "net": 0.001638,
+   "loc": 3.11e-05,
+   "pred": 0.0023195000000000004,
+   "pcomp": 0.00026540000000000005,
+   "pnet": 0.0020395,
+   "ploc": 1.46e-05,
+   "best1": 0.0004401,
+   "speedup": 0.2246898453055598,
+   "pred_speedup": 0.19,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    5461,
+    5462,
+    5461
+   ],
+   "machine_comp": [
+    0.00029,
+    0.00019
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 32768,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.0037457,
+   "spread": 0.04546188630490957,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0010062,
+   "net": 0.0026916,
+   "loc": 5.15e-05,
+   "pred": 0.0045799000000000005,
+   "pcomp": 0.0009421000000000001,
+   "pnet": 0.0036086,
+   "ploc": 2.9100000000000003e-05,
+   "best1": 0.0017235,
+   "speedup": 0.4601276129962357,
+   "pred_speedup": 0.376,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    10923,
+    10922,
+    10923
+   ],
+   "machine_comp": [
+    0.001006,
+    0.0006180000000000001
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 65536,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.0085962,
+   "spread": 0.026323636407008386,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0039782,
+   "net": 0.004539,
+   "loc": 7.86e-05,
+   "pred": 0.011182000000000001,
+   "pcomp": 0.0043766,
+   "pnet": 0.0067472,
+   "ploc": 5.83e-05,
+   "best1": 0.006685,
+   "speedup": 0.7776692026709476,
+   "pred_speedup": 0.598,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    21845,
+    21846,
+    21845
+   ],
+   "machine_comp": [
+    0.003978000000000001,
+    0.0023450000000000003
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 131072,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.0224499,
+   "spread": 0.014291905125696456,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0157635,
+   "net": 0.0065434,
+   "loc": 0.000135,
+   "pred": 0.0297779,
+   "pcomp": 0.0166373,
+   "pnet": 0.0130241,
+   "ploc": 0.00011650000000000001,
+   "best1": 0.026569600000000002,
+   "speedup": 1.1835063853291108,
+   "pred_speedup": 0.892,
+   "win": true,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    43691,
+    43690,
+    43691
+   ],
+   "machine_comp": [
+    0.015764,
+    0.009201
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 262144,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.06809910000000001,
+   "spread": 0.019299654241687232,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0652945,
+   "net": 0.0020689000000000003,
+   "loc": 0.0002562,
+   "pred": 0.0917621,
+   "pcomp": 0.0659511,
+   "pnet": 0.025578,
+   "ploc": 0.00023300000000000003,
+   "best1": 0.10133310000000001,
+   "speedup": 1.4880240708026977,
+   "pred_speedup": 1.104,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    87381,
+    87382,
+    87381
+   ],
+   "machine_comp": [
+    0.065294,
+    0.033451
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 16384,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.0020084,
+   "spread": 0.029180011183976402,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0002485,
+   "net": 0.0017266999999999998,
+   "loc": 3.35e-05,
+   "pred": 0.0019547,
+   "pcomp": 0.0002162,
+   "pnet": 0.0017224,
+   "ploc": 1.6e-05,
+   "best1": 0.0004401,
+   "speedup": 0.2191296554471221,
+   "pred_speedup": 0.225,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    4358,
+    4358,
+    7668
+   ],
+   "machine_comp": [
+    0.000249,
+    0.000244
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 32768,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.0038472,
+   "spread": 0.01738351726499319,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0008950000000000001,
+   "net": 0.0029005999999999997,
+   "loc": 5.38e-05,
+   "pred": 0.003896,
+   "pcomp": 0.0007894,
+   "pnet": 0.0030751,
+   "ploc": 3.16e-05,
+   "best1": 0.0017235,
+   "speedup": 0.4479881472239551,
+   "pred_speedup": 0.442,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    9063,
+    9063,
+    14642
+   ],
+   "machine_comp": [
+    0.0008950000000000001,
+    0.000796
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 65536,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.008562900000000002,
+   "spread": 0.020347034527946593,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0034987,
+   "net": 0.0053632,
+   "loc": 8.86e-05,
+   "pred": 0.0086458,
+   "pcomp": 0.0033442,
+   "pnet": 0.0052363999999999996,
+   "ploc": 6.53e-05,
+   "best1": 0.006685,
+   "speedup": 0.7806934566560393,
+   "pred_speedup": 0.773,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    16568,
+    16567,
+    32401
+   ],
+   "machine_comp": [
+    0.0031090000000000002,
+    0.0034990000000000004
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 131072,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.023096699999999998,
+   "spread": 0.013702566782052015,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0137197,
+   "net": 0.0092256,
+   "loc": 0.0001482,
+   "pred": 0.0232566,
+   "pcomp": 0.01293,
+   "pnet": 0.010197,
+   "ploc": 0.0001296,
+   "best1": 0.026569600000000002,
+   "speedup": 1.1503634718379685,
+   "pred_speedup": 1.142,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    33863,
+    33863,
+    63346
+   ],
+   "machine_comp": [
+    0.013720000000000001,
+    0.012631
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 262144,
+   "gpus": 3,
+   "machines": 2,
+   "t": 0.0724754,
+   "spread": 0.03999102445835089,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0567486,
+   "net": 0.0154275,
+   "loc": 0.0002874,
+   "pred": 0.0699904,
+   "pcomp": 0.050185400000000005,
+   "pnet": 0.019544000000000002,
+   "ploc": 0.000261,
+   "best1": 0.10133310000000001,
+   "speedup": 1.3981723453751207,
+   "pred_speedup": 1.448,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda5"
+   ],
+   "gpu_bodies": [
+    66356,
+    66355,
+    129433
+   ],
+   "machine_comp": [
+    0.056749,
+    0.048746000000000005
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 16384,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0016453,
+   "spread": 0.020670875108305516,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0002309,
+   "net": 0.0013814,
+   "loc": 3.3799999999999995e-05,
+   "pred": 0.0018643000000000002,
+   "pcomp": 0.0002008,
+   "pnet": 0.0016472000000000001,
+   "ploc": 1.6400000000000002e-05,
+   "best1": 0.0004401,
+   "speedup": 0.26748921169391604,
+   "pred_speedup": 0.236,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    4096,
+    4096,
+    4096,
+    4096
+   ],
+   "machine_comp": [
+    0.000222,
+    0.00023
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 32768,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0033712,
+   "spread": 0.01614108503960551,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0008012000000000001,
+   "net": 0.0025224,
+   "loc": 5.05e-05,
+   "pred": 0.0036256,
+   "pcomp": 0.0007688,
+   "pnet": 0.0028241,
+   "ploc": 3.2800000000000004e-05,
+   "best1": 0.0017235,
+   "speedup": 0.5112422876127195,
+   "pred_speedup": 0.475,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    8192,
+    8192,
+    8192,
+    8192
+   ],
+   "machine_comp": [
+    0.000787,
+    0.0008010000000000001
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 65536,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0078245,
+   "spread": 0.008445513640784164,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0030642,
+   "net": 0.0049083,
+   "loc": 8.730000000000001e-05,
+   "pred": 0.0085259,
+   "pcomp": 0.0032824,
+   "pnet": 0.0051779,
+   "ploc": 6.55e-05,
+   "best1": 0.006685,
+   "speedup": 0.8543676912262764,
+   "pred_speedup": 0.784,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    16384,
+    16384,
+    16384,
+    16384
+   ],
+   "machine_comp": [
+    0.002831,
+    0.0030640000000000003
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 131072,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.021102,
+   "spread": 0.0010624270767130347,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0121474,
+   "net": 0.0098846,
+   "loc": 0.0001515,
+   "pred": 0.022494700000000003,
+   "pcomp": 0.012478,
+   "pnet": 0.0098856,
+   "ploc": 0.0001311,
+   "best1": 0.026569600000000002,
+   "speedup": 1.259103402521088,
+   "pred_speedup": 1.181,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    32768,
+    32768,
+    32768,
+    32768
+   ],
+   "machine_comp": [
+    0.011066000000000001,
+    0.012147
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "even",
+   "bodies": 262144,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0693009,
+   "spread": 0.016389414808284257,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0558383,
+   "net": 0.0133125,
+   "loc": 0.0002809,
+   "pred": 0.0690265,
+   "pcomp": 0.049463299999999995,
+   "pnet": 0.019301,
+   "ploc": 0.00026210000000000003,
+   "best1": 0.10133310000000001,
+   "speedup": 1.4622191053795839,
+   "pred_speedup": 1.468,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    65536,
+    65536,
+    65536,
+    65536
+   ],
+   "machine_comp": [
+    0.055838,
+    0.047782
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 16384,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0016211,
+   "spread": 0.0070195055286371676,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.00022850000000000002,
+   "net": 0.0013568,
+   "loc": 3.3e-05,
+   "pred": 0.0018687,
+   "pcomp": 0.0001999,
+   "pnet": 0.0016523000000000002,
+   "ploc": 1.6400000000000002e-05,
+   "best1": 0.0004401,
+   "speedup": 0.2714823268151255,
+   "pred_speedup": 0.236,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    4112,
+    4112,
+    4080,
+    4080
+   ],
+   "machine_comp": [
+    0.000224,
+    0.000228
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 32768,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0033766,
+   "spread": 0.011982864503759525,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0007995,
+   "net": 0.002525,
+   "loc": 5.25e-05,
+   "pred": 0.0036948,
+   "pcomp": 0.0007368,
+   "pnet": 0.0029248,
+   "ploc": 3.32e-05,
+   "best1": 0.0017235,
+   "speedup": 0.5104246875555293,
+   "pred_speedup": 0.466,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    8537,
+    8537,
+    7847,
+    7847
+   ],
+   "machine_comp": [
+    0.0007890000000000001,
+    0.0007980000000000001
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 65536,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0079276,
+   "spread": 0.013199610958834731,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0031283,
+   "net": 0.0048902,
+   "loc": 8.730000000000001e-05,
+   "pred": 0.008588,
+   "pcomp": 0.0031475,
+   "pnet": 0.0053739999999999994,
+   "ploc": 6.64e-05,
+   "best1": 0.006685,
+   "speedup": 0.8432564710631213,
+   "pred_speedup": 0.778,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    15708,
+    15708,
+    17060,
+    17060
+   ],
+   "machine_comp": [
+    0.0029500000000000004,
+    0.003128
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 131072,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.0234326,
+   "spread": 0.005738623243562265,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0158193,
+   "net": 0.007420899999999999,
+   "loc": 0.000149,
+   "pred": 0.0224393,
+   "pcomp": 0.0122439,
+   "pnet": 0.0100635,
+   "ploc": 0.00013189999999999998,
+   "best1": 0.026569600000000002,
+   "speedup": 1.1338733217824741,
+   "pred_speedup": 1.184,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    32129,
+    32128,
+    33408,
+    33407
+   ],
+   "machine_comp": [
+    0.015819,
+    0.012153
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "speed",
+   "bodies": 262144,
+   "gpus": 4,
+   "machines": 2,
+   "t": 0.06949720000000001,
+   "spread": 0.014741878627337552,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0549184,
+   "net": 0.014299300000000001,
+   "loc": 0.0002835,
+   "pred": 0.0684767,
+   "pcomp": 0.048570999999999996,
+   "pnet": 0.019642,
+   "ploc": 0.0002637,
+   "best1": 0.10133310000000001,
+   "speedup": 1.4580889589796422,
+   "pred_speedup": 1.48,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2"
+   ],
+   "gpu_bodies": [
+    64328,
+    64329,
+    66743,
+    66744
+   ],
+   "machine_comp": [
+    0.054918,
+    0.048042
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 16384,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.0032234,
+   "spread": 0.014995137559996295,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0004309,
+   "net": 0.0029749,
+   "loc": 2.65e-05,
+   "pred": 0.0035712,
+   "pcomp": 0.0003787,
+   "pnet": 0.0031761,
+   "ploc": 1.6400000000000002e-05,
+   "best1": 0.0004401,
+   "speedup": 0.13653285350871752,
+   "pred_speedup": 0.123,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    4096,
+    4096,
+    4096,
+    4096
+   ],
+   "machine_comp": [
+    0.000222,
+    0.000218,
+    0.000157,
+    0.000431
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 32768,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.0056178999999999995,
+   "spread": 0.012308356726409087,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0015455000000000002,
+   "net": 0.0047897999999999994,
+   "loc": 4.4e-05,
+   "pred": 0.006829,
+   "pcomp": 0.0018547000000000001,
+   "pnet": 0.0049415,
+   "ploc": 3.2800000000000004e-05,
+   "best1": 0.0017235,
+   "speedup": 0.3067872336638246,
+   "pred_speedup": 0.252,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    8192,
+    8192,
+    8192,
+    8192
+   ],
+   "machine_comp": [
+    0.0007840000000000001,
+    0.000781,
+    0.000475,
+    0.001545
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 65536,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.0121463,
+   "spread": 0.010191925876902746,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0056838,
+   "net": 0.0092338,
+   "loc": 7.75e-05,
+   "pred": 0.0158064,
+   "pcomp": 0.0072686,
+   "pnet": 0.008472200000000001,
+   "ploc": 6.55e-05,
+   "best1": 0.006685,
+   "speedup": 0.5503733647283535,
+   "pred_speedup": 0.423,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    16384,
+    16384,
+    16384,
+    16384
+   ],
+   "machine_comp": [
+    0.002832,
+    0.003029,
+    0.00177,
+    0.005684000000000001
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 131072,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.036805500000000005,
+   "spread": 0.009895236536257804,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0310444,
+   "net": 0.0255932,
+   "loc": 0.0001478,
+   "pred": 0.0382945,
+   "pcomp": 0.0226296,
+   "pnet": 0.0155338,
+   "ploc": 0.0001311,
+   "best1": 0.026569600000000002,
+   "speedup": 0.7218921085163902,
+   "pred_speedup": 0.694,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    32768,
+    32768,
+    32768,
+    32768
+   ],
+   "machine_comp": [
+    0.011064000000000001,
+    0.012003999999999999,
+    0.006925,
+    0.031044000000000002
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 262144,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.1225573,
+   "spread": 0.017327429318961224,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.11555800000000001,
+   "net": 0.0673567,
+   "loc": 0.00027489999999999996,
+   "pred": 0.1175256,
+   "pcomp": 0.0876066,
+   "pnet": 0.0296569,
+   "ploc": 0.00026210000000000003,
+   "best1": 0.10133310000000001,
+   "speedup": 0.8268222292756124,
+   "pred_speedup": 0.862,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    65536,
+    65536,
+    65536,
+    65536
+   ],
+   "machine_comp": [
+    0.054924,
+    0.047774000000000004,
+    0.027316,
+    0.11555800000000001
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 16384,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.0032245,
+   "spread": 0.027074042445519784,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.00023,
+   "net": 0.0030022000000000004,
+   "loc": 2.75e-05,
+   "pred": 0.0045304,
+   "pcomp": 0.00019040000000000002,
+   "pnet": 0.0043208000000000005,
+   "ploc": 1.92e-05,
+   "best1": 0.0004401,
+   "speedup": 0.1364862769421616,
+   "pred_speedup": 0.097,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    3836,
+    3806,
+    6750,
+    1992
+   ],
+   "machine_comp": [
+    0.00019500000000000002,
+    0.000218,
+    0.00023,
+    0.000223
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 32768,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.0057816000000000005,
+   "spread": 0.0044168081199986746,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0007865999999999999,
+   "net": 0.0049501,
+   "loc": 4.44e-05,
+   "pred": 0.0080123,
+   "pcomp": 0.0007298000000000001,
+   "pnet": 0.007243,
+   "ploc": 3.95e-05,
+   "best1": 0.0017235,
+   "speedup": 0.2981008717310087,
+   "pred_speedup": 0.215,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    8373,
+    7696,
+    13527,
+    3172
+   ],
+   "machine_comp": [
+    0.000787,
+    0.0007800000000000001,
+    0.0007750000000000001,
+    0.000662
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 65536,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.012422,
+   "spread": 0.004379090248040643,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0030276,
+   "net": 0.009507999999999999,
+   "loc": 7.93e-05,
+   "pred": 0.0167127,
+   "pcomp": 0.0029441000000000003,
+   "pnet": 0.013689999999999999,
+   "ploc": 7.86e-05,
+   "best1": 0.006685,
+   "speedup": 0.5381581065850909,
+   "pred_speedup": 0.4,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    14591,
+    15847,
+    28535,
+    6563
+   ],
+   "machine_comp": [
+    0.002835,
+    0.003028,
+    0.002928,
+    0.002747
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 131072,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.0291407,
+   "spread": 0.0008716570750070639,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0127407,
+   "net": 0.0162424,
+   "loc": 0.0001564,
+   "pred": 0.0364921,
+   "pcomp": 0.0112227,
+   "pnet": 0.0251163,
+   "ploc": 0.0001532,
+   "best1": 0.026569600000000002,
+   "speedup": 0.9117694496014167,
+   "pred_speedup": 0.728,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    29371,
+    30539,
+    54942,
+    16220
+   ],
+   "machine_comp": [
+    0.012741,
+    0.010830000000000001,
+    0.011506,
+    0.011880000000000002
+   ]
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 262144,
+   "gpus": 4,
+   "machines": 4,
+   "t": 0.0841456,
+   "spread": 0.005364057715449937,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0601934,
+   "net": 0.038017600000000006,
+   "loc": 0.0002857,
+   "pred": 0.0936703,
+   "pcomp": 0.043556199999999996,
+   "pnet": 0.049808,
+   "ploc": 0.0003062,
+   "best1": 0.10133310000000001,
+   "speedup": 1.2042590462246392,
+   "pred_speedup": 1.082,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    57572,
+    59733,
+    112299,
+    32540
+   ],
+   "machine_comp": [
+    0.045841,
+    0.043833,
+    0.043554,
+    0.060192999999999997
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 16384,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0031927,
+   "spread": 0.010204081632652916,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.000283,
+   "net": 0.0030112000000000003,
+   "loc": 3.44e-05,
+   "pred": 0.0036633,
+   "pcomp": 0.0002164,
+   "pnet": 0.0034282,
+   "ploc": 1.87e-05,
+   "best1": 0.0004401,
+   "speedup": 0.13784571052714004,
+   "pred_speedup": 0.12,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    2341,
+    2340,
+    2341,
+    2340,
+    2341,
+    2340,
+    2341
+   ],
+   "machine_comp": [
+    0.00014000000000000001,
+    0.00015900000000000002,
+    0.000107,
+    0.000283
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 32768,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0054693,
+   "spread": 0.00957051622229963,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0009717,
+   "net": 0.0049332,
+   "loc": 5.5599999999999996e-05,
+   "pred": 0.0065435,
+   "pcomp": 0.0010599000000000001,
+   "pnet": 0.0054462,
+   "ploc": 3.74e-05,
+   "best1": 0.0017235,
+   "speedup": 0.31512259338489385,
+   "pred_speedup": 0.263,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    4681,
+    4681,
+    4681,
+    4682,
+    4681,
+    4681,
+    4681
+   ],
+   "machine_comp": [
+    0.00047599999999999997,
+    0.000483,
+    0.000298,
+    0.000972
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 65536,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0114516,
+   "spread": 0.01410814496250057,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0046793,
+   "net": 0.0097112,
+   "loc": 9.48e-05,
+   "pred": 0.0137096,
+   "pcomp": 0.0041535,
+   "pnet": 0.0094812,
+   "ploc": 7.489999999999999e-05,
+   "best1": 0.006685,
+   "speedup": 0.5837612211394041,
+   "pred_speedup": 0.488,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    9362,
+    9363,
+    9362,
+    9362,
+    9362,
+    9363,
+    9362
+   ],
+   "machine_comp": [
+    0.001645,
+    0.001761,
+    0.0010680000000000002,
+    0.004679
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 131072,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0274636,
+   "spread": 0.016766589503355505,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0168765,
+   "net": 0.0198824,
+   "loc": 0.0001757,
+   "pred": 0.0306323,
+   "pcomp": 0.0129312,
+   "pnet": 0.017551300000000002,
+   "ploc": 0.00014979999999999998,
+   "best1": 0.026569600000000002,
+   "speedup": 0.9674478218441865,
+   "pred_speedup": 0.867,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    18725,
+    18724,
+    18725,
+    18724,
+    18725,
+    18724,
+    18725
+   ],
+   "machine_comp": [
+    0.0074800000000000005,
+    0.006784,
+    0.00417,
+    0.016876000000000002
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "even",
+   "bodies": 262144,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0771815,
+   "spread": 0.009893092661701323,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0622498,
+   "net": 0.049012,
+   "loc": 0.0003251,
+   "pred": 0.0840529,
+   "pcomp": 0.0500609,
+   "pnet": 0.0336924,
+   "ploc": 0.00029959999999999996,
+   "best1": 0.10133310000000001,
+   "speedup": 1.312919546782584,
+   "pred_speedup": 1.206,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    37449,
+    37449,
+    37449,
+    37450,
+    37449,
+    37449,
+    37449
+   ],
+   "machine_comp": [
+    0.028082000000000003,
+    0.026982,
+    0.015281000000000001,
+    0.06225
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 16384,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0031690999999999998,
+   "spread": 0.01233505450372921,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0001618,
+   "net": 0.0029909,
+   "loc": 3.51e-05,
+   "pred": 0.0036341999999999998,
+   "pcomp": 0.00011990000000000001,
+   "pnet": 0.0034942000000000003,
+   "ploc": 2.02e-05,
+   "best1": 0.0004401,
+   "speedup": 0.13887223501940615,
+   "pred_speedup": 0.121,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    2415,
+    2416,
+    2397,
+    2396,
+    4251,
+    1254,
+    1255
+   ],
+   "machine_comp": [
+    0.00014099999999999998,
+    0.00016,
+    0.00015900000000000002,
+    0.000162
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 32768,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0054788,
+   "spread": 0.006375011416567729,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0005181,
+   "net": 0.0049153,
+   "loc": 5.66e-05,
+   "pred": 0.0064638000000000004,
+   "pcomp": 0.0004598,
+   "pnet": 0.0059629,
+   "ploc": 4.1e-05,
+   "best1": 0.0017235,
+   "speedup": 0.31457618456596337,
+   "pred_speedup": 0.267,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    5275,
+    5275,
+    4849,
+    4850,
+    8522,
+    1999,
+    1998
+   ],
+   "machine_comp": [
+    0.00051,
+    0.000483,
+    0.000518,
+    0.000424
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 65536,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0106082,
+   "spread": 0.005091611144760885,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0020147,
+   "net": 0.0088664,
+   "loc": 9.669999999999999e-05,
+   "pred": 0.0121145,
+   "pcomp": 0.0018809,
+   "pnet": 0.0101519,
+   "ploc": 8.18e-05,
+   "best1": 0.006685,
+   "speedup": 0.6301728851266002,
+   "pred_speedup": 0.552,
+   "win": false,
+   "pred_win": false,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    9326,
+    9326,
+    10128,
+    10128,
+    18238,
+    4195,
+    4195
+   ],
+   "machine_comp": [
+    0.001645,
+    0.001916,
+    0.001962,
+    0.0020150000000000003
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 131072,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0237154,
+   "spread": 0.008590081319436546,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.0085497,
+   "net": 0.0163263,
+   "loc": 0.0001786,
+   "pred": 0.0253167,
+   "pcomp": 0.0071013000000000005,
+   "pnet": 0.018054300000000002,
+   "ploc": 0.00016109999999999999,
+   "best1": 0.026569600000000002,
+   "speedup": 1.120352176223045,
+   "pred_speedup": 1.049,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    18579,
+    18580,
+    19318,
+    19319,
+    34756,
+    10260,
+    10260
+   ],
+   "machine_comp": [
+    0.007072,
+    0.006895,
+    0.006946,
+    0.00855
+   ]
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "speed",
+   "bodies": 262144,
+   "gpus": 7,
+   "machines": 4,
+   "t": 0.0647294,
+   "spread": 0.0062867008871871745,
+   "nclean": 3,
+   "nall": 3,
+   "others": [
+    "none"
+   ],
+   "comp": 0.041197899999999996,
+   "net": 0.036764000000000005,
+   "loc": 0.0003313,
+   "pred": 0.062210800000000004,
+   "pcomp": 0.0277137,
+   "pnet": 0.0341751,
+   "ploc": 0.000322,
+   "best1": 0.10133310000000001,
+   "speedup": 1.565488016264634,
+   "pred_speedup": 1.629,
+   "win": true,
+   "pred_win": true,
+   "machine_names": [
+    "cuda3",
+    "cuda2",
+    "cuda5",
+    "cuda4"
+   ],
+   "gpu_hosts": [
+    "cuda3",
+    "cuda3",
+    "cuda2",
+    "cuda2",
+    "cuda5",
+    "cuda4",
+    "cuda4"
+   ],
+   "gpu_bodies": [
+    36632,
+    36632,
+    38008,
+    38007,
+    71455,
+    20705,
+    20705
+   ],
+   "machine_comp": [
+    0.027683,
+    0.026976,
+    0.028626000000000002,
+    0.041198
+   ]
+  }
+ ],
+ "breakeven": [
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "even",
+   "pred": 8427.0,
+   "pred_note": "",
+   "meas": 177323.59998904893,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0,1",
+   "label": "2 GPUs, 1 machine",
+   "split": "speed",
+   "pred": 8427.0,
+   "pred_note": "",
+   "meas": 224997.77834315805,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "even",
+   "pred": null,
+   "pred_note": "loses at every calibrated size",
+   "meas": 234135.78941817096,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0 cuda5:0",
+   "label": "2 GPUs, 2 machines",
+   "split": "speed",
+   "pred": 190508.0,
+   "pred_note": "",
+   "meas": 128382.86909640729,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "even",
+   "pred": 181010.0,
+   "pred_note": "",
+   "meas": 99250.8560908255,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0,1 cuda5:0",
+   "label": "3 GPUs, 2 machines",
+   "split": "speed",
+   "pred": 100616.0,
+   "pred_note": "",
+   "meas": 102031.06878554827,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "even",
+   "pred": 96176.0,
+   "pred_note": "",
+   "meas": 86827.81610477694,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1",
+   "label": "4 GPUs, 2 machines",
+   "split": "speed",
+   "pred": 96219.0,
+   "pred_note": "",
+   "meas": 97676.20037395088,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "even",
+   "pred": null,
+   "pred_note": "loses at every calibrated size",
+   "meas": null,
+   "meas_note": "loses at every timed size"
+  },
+  {
+   "cfg": "cuda3:0 cuda2:0 cuda5:0 cuda4:0",
+   "label": "4 GPUs, 4 machines",
+   "split": "speed",
+   "pred": 224345.0,
+   "pred_note": "",
+   "meas": 164985.72220107506,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "even",
+   "pred": 170952.0,
+   "pred_note": "",
+   "meas": 141297.93685162644,
+   "meas_note": ""
+  },
+  {
+   "cfg": "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1",
+   "label": "7 GPUs, 4 machines",
+   "split": "speed",
+   "pred": 123811.0,
+   "pred_note": "",
+   "meas": 114302.59900124866,
+   "meas_note": ""
+  }
+ ],
+ "decisions": [
+  {
+   "bodies": 16384,
+   "best": "2 GPUs, 1 machine even",
+   "chosen": "2 GPUs, 1 machine even",
+   "same": true,
+   "regret": 0.0,
+   "multi_right": true
+  },
+  {
+   "bodies": 32768,
+   "best": "2 GPUs, 1 machine speed",
+   "chosen": "2 GPUs, 1 machine even",
+   "same": false,
+   "regret": 0.0023863094020593056,
+   "multi_right": true
+  },
+  {
+   "bodies": 65536,
+   "best": "2 GPUs, 1 machine speed",
+   "chosen": "2 GPUs, 1 machine even",
+   "same": false,
+   "regret": 0.003687550969755149,
+   "multi_right": true
+  },
+  {
+   "bodies": 131072,
+   "best": "4 GPUs, 2 machines even",
+   "chosen": "4 GPUs, 2 machines speed",
+   "same": false,
+   "regret": 0.11044450762960878,
+   "multi_right": true
+  },
+  {
+   "bodies": 262144,
+   "best": "7 GPUs, 4 machines speed",
+   "chosen": "7 GPUs, 4 machines speed",
+   "same": true,
+   "regret": 0.0,
+   "multi_right": true
+  }
+ ],
+ "mape": 12.849294673706254,
+ "n": 60,
+ "mape_cfg": {
+  "cuda3:0,1": 7.115547915773821,
+  "cuda3:0 cuda5:0": 12.42194325915157,
+  "cuda3:0,1 cuda5:0": 14.719285648158639,
+  "cuda3:0,1 cuda2:0,1": 7.555189166537778,
+  "cuda3:0 cuda2:0 cuda5:0 cuda4:0": 22.08021158875317,
+  "cuda3:0,1 cuda2:0,1 cuda5:0 cuda4:0,1": 13.203590463862547
+ },
+ "outcome_right": 55,
+ "outcome_n": 60,
+ "net": {
+  "alpha": 0.0004702281227941086,
+  "beta": 111368135.9501943
+ },
+ "others": {
+  "timed_with_others": 0,
+  "timed": 180,
+  "calib_with_others": [
+   {
+    "host": "cuda5",
+    "bodies": 8192,
+    "others": "cuda5=idle:3835712/sk12995/0;",
+    "dev": -0.031847133757961776
+   },
+   {
+    "host": "cuda5",
+    "bodies": 16384,
+    "others": "cuda5=idle:3837491/sk12995/2;",
+    "dev": -0.012236573759347391
+   }
+  ],
+  "calib": 72
+ },
+ "pred_commit": "10a6edf",
+ "check": {
+  "bodies": 12000,
+  "runs": 4,
+  "dx": 2.76e-07,
+  "ok": true
+ }
+}

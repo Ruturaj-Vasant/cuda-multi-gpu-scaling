@@ -1,0 +1,30 @@
+rmat16 1GPU: check vs CPU: L1 error 5.456e-08, max error 2.400e-10 -> OK
+rmat16 2GPU plain: check vs CPU: L1 error 5.456e-08, max error 2.400e-10 -> OK
+rmat16 2GPU chunk: check vs CPU: L1 error 5.456e-08, max error 2.400e-10 -> OK
+rmat16 2GPU peer: check vs CPU: L1 error 5.456e-08, max error 2.400e-10 -> OK
+rmat16 2GPU p2p: check vs CPU: L1 error 5.456e-08, max error 2.400e-10 -> OK
+rmat16 2GPU split0.7: check vs CPU: L1 error 5.456e-08, max error 2.400e-10 -> OK
+rmat20 1GPU: check vs CPU: L1 error 6.577e-08, max error 2.409e-10 -> OK
+rmat20 2GPU plain: check vs CPU: L1 error 6.577e-08, max error 2.409e-10 -> OK
+rmat20 2GPU chunk: check vs CPU: L1 error 6.577e-08, max error 2.409e-10 -> OK
+rmat20 2GPU peer: check vs CPU: L1 error 6.577e-08, max error 2.409e-10 -> OK
+rmat20 2GPU p2p: check vs CPU: L1 error 6.577e-08, max error 2.409e-10 -> OK
+rmat20 2GPU split0.7: check vs CPU: L1 error 6.577e-08, max error 2.409e-10 -> OK
+rmat22 1GPU: check vs CPU: L1 error 6.842e-08, max error 4.204e-10 -> OK
+rmat22 2GPU plain: check vs CPU: L1 error 6.842e-08, max error 4.204e-10 -> OK
+rmat22 2GPU chunk: check vs CPU: L1 error 6.842e-08, max error 4.204e-10 -> OK
+rmat22 2GPU peer: check vs CPU: L1 error 6.842e-08, max error 4.204e-10 -> OK
+rmat22 2GPU p2p: check vs CPU: L1 error 6.842e-08, max error 4.204e-10 -> OK
+rmat22 2GPU split0.7: check vs CPU: L1 error 6.842e-08, max error 4.204e-10 -> OK
+roadNet-CA 1GPU: check vs CPU: L1 error 4.231e-08, max error 2.120e-13 -> OK
+roadNet-CA 2GPU plain: check vs CPU: L1 error 4.231e-08, max error 2.120e-13 -> OK
+roadNet-CA 2GPU chunk: check vs CPU: L1 error 4.231e-08, max error 2.120e-13 -> OK
+roadNet-CA 2GPU peer: check vs CPU: L1 error 4.231e-08, max error 2.120e-13 -> OK
+roadNet-CA 2GPU p2p: check vs CPU: L1 error 4.231e-08, max error 2.120e-13 -> OK
+roadNet-CA 2GPU split0.7: check vs CPU: L1 error 4.231e-08, max error 2.120e-13 -> OK
+lj 1GPU: check vs CPU: L1 error 6.605e-08, max error 1.082e-11 -> OK
+lj 2GPU plain: check vs CPU: L1 error 6.605e-08, max error 1.082e-11 -> OK
+lj 2GPU chunk: check vs CPU: L1 error 6.605e-08, max error 1.082e-11 -> OK
+lj 2GPU peer: check vs CPU: L1 error 6.605e-08, max error 1.082e-11 -> OK
+lj 2GPU p2p: check vs CPU: L1 error 6.605e-08, max error 1.082e-11 -> OK
+lj 2GPU split0.7: check vs CPU: L1 error 6.605e-08, max error 1.082e-11 -> OK

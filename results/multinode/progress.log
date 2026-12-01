@@ -1,0 +1,30 @@
+[17:50:17] build
+[17:50:24] A network probe
+[17:51:32] B single GPUs
+[17:56:00] C multi
+[18:05:12] C rep 1 done
+[18:14:26] C rep 2 done
+[18:38:06] C rep 3 done
+[18:38:06] all done
+[18:40:23] build
+[18:40:32] redo B cuda5
+[18:49:39] redo C with cuda5
+[18:53:05] build
+[18:53:14] redo B cuda5
+[18:53:14] redo C with cuda5, machines: cuda3 cuda5
+[18:53:48] build
+[18:53:56] A network probe
+[18:55:06] B single GPUs
+[19:07:28] C multi
+[19:22:51] C rep 1 done
+[19:32:39] C rep 2 done
+[19:41:44] C rep 3 done
+[19:41:44] all done
+[19:41:54] build
+[19:42:03] redo the clean run's one failed run (hung on a port collision, fixed by the handshake)
+[19:42:06] D model-guided split
+[19:49:17] E slower links
+[19:53:37] E rep 1 done
+[19:57:51] E rep 2 done
+[20:03:32] E rep 3 done
+[20:03:32] extra done

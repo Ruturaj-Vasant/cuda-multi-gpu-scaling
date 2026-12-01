@@ -1,0 +1,30 @@
+generated R-MAT scale 16 ef 16: 1048084 edges in 0.0 s
+wrote /scratch/rvt2018/p4data/rmat16.bin: n=65536 m=1048084 dangling=25113 (0.0 s total)
+generated R-MAT scale 18 ef 16: 4193569 edges in 0.1 s
+wrote /scratch/rvt2018/p4data/rmat18.bin: n=262144 m=4193569 dangling=113027 (0.2 s total)
+generated R-MAT scale 20 ef 16: 16776101 edges in 0.2 s
+wrote /scratch/rvt2018/p4data/rmat20.bin: n=1048576 m=16776101 dangling=501757 (0.8 s total)
+generated R-MAT scale 22 ef 16: 67107034 edges in 0.8 s
+wrote /scratch/rvt2018/p4data/rmat22.bin: n=4194304 m=67107034 dangling=2185229 (4.5 s total)
+generated R-MAT scale 24 ef 16: 268432672 edges in 3.4 s
+wrote /scratch/rvt2018/p4data/rmat24.bin: n=16777216 m=268432672 dangling=9394703 (23.5 s total)
+generated R-MAT scale 25 ef 16: 536867421 edges in 8.2 s
+wrote /scratch/rvt2018/p4data/rmat25.bin: n=33554432 m=536867421 dangling=19412097 (53.7 s total)
+generated R-MAT scale 26 ef 16: 1073737592 edges in 15.3 s
+wrote /scratch/rvt2018/p4data/rmat26.bin: n=67108864 m=1073737592 dangling=39999459 (117.6 s total)
+generated R-MAT scale 27 ef 16: 2147478145 edges in 34.3 s
+wrote /scratch/rvt2018/p4data/rmat27.bin: n=134217728 m=2147478145 dangling=82278264 (268.8 s total)
+generated R-MAT scale 22 ef 2: 8388388 edges in 0.2 s
+wrote /scratch/rvt2018/p4data/rmat22_ef2.bin: n=4194304 m=8388388 dangling=3232602 (0.6 s total)
+generated R-MAT scale 22 ef 4: 16776747 edges in 0.2 s
+wrote /scratch/rvt2018/p4data/rmat22_ef4.bin: n=4194304 m=16776747 dangling=2918463 (1.2 s total)
+generated R-MAT scale 22 ef 8: 33553511 edges in 0.4 s
+wrote /scratch/rvt2018/p4data/rmat22_ef8.bin: n=4194304 m=33553511 dangling=2564189 (2.3 s total)
+generated R-MAT scale 22 ef 32: 134214121 edges in 1.6 s
+wrote /scratch/rvt2018/p4data/rmat22_ef32.bin: n=4194304 m=134214121 dangling=1797407 (9.3 s total)
+read 68475391 edges, 4847571 vertices in 7.7 s
+wrote /scratch/rvt2018/p4data/soc-LiveJournal1.bin: n=4847571 m=68475391 dangling=553239 (11.3 s total)
+read 5533214 edges, 1971281 vertices in 0.6 s
+wrote /scratch/rvt2018/p4data/roadNet-CA.bin: n=1971281 m=5533214 dangling=6075 (0.7 s total)
+75bd846cfb0e2f19cefe5c67192c1e22  /scratch/rvt2018/p4data/rmat16.bin
+5678325ecefc1ea797ea85b0ee85f91a  /scratch/rvt2018/p4data/rmat20.bin

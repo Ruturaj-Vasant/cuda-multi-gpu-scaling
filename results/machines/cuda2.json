@@ -1,0 +1,236 @@
+{
+ "host": "cuda2",
+ "date": "2026-11-25T22:36:42Z",
+ "commit": "ed7d2f8",
+ "raw": "results/machines/cuda2.raw.txt",
+ "others_before": "none",
+ "others_after": "none",
+ "gpus": [
+  {
+   "index": 0,
+   "name": "NVIDIA GeForce RTX 2080 Ti",
+   "compute_capability": "7.5",
+   "memory_MiB": 11264.0,
+   "max_sm_clock_MHz": 2160.0,
+   "max_mem_clock_MHz": 7000.0,
+   "pcie_gen": 3.0,
+   "pcie_width": 16.0,
+   "driver": "595.104.02",
+   "sms": 68,
+   "bus_bits": 352,
+   "cpu_affinity": "1,3,5,7,9,11",
+   "numa_node": 1.0
+  },
+  {
+   "index": 1,
+   "name": "NVIDIA GeForce RTX 2080 Ti",
+   "compute_capability": "7.5",
+   "memory_MiB": 11264.0,
+   "max_sm_clock_MHz": 2160.0,
+   "max_mem_clock_MHz": 7000.0,
+   "pcie_gen": 3.0,
+   "pcie_width": 16.0,
+   "driver": "595.104.02",
+   "sms": 68,
+   "bus_bits": 352,
+   "cpu_affinity": "1,3,5,7,9,11",
+   "numa_node": 1.0
+  }
+ ],
+ "topology": {
+  "gpu_count": 2,
+  "gpu0_gpu1_link": "PHB",
+  "p2p": false,
+  "same_socket": true,
+  "legend": "SYS: through PCIe and the link between CPU sockets; PHB: through one CPU's PCIe host bridge"
+ },
+ "cpu": {
+  "model": "Intel(R) Xeon(R) CPU E5-2660 v3 @ 2.60GHz",
+  "sockets": 2.0,
+  "cores_per_socket": 10.0,
+  "threads_per_core": 2.0,
+  "numa_nodes": 2.0
+ },
+ "measured": {
+  "devprobe_gpu": 0,
+  "device": {
+   "peak_bw_GBs": 616.0,
+   "l2_MB": 5.5,
+   "stream_GBs": 501.0,
+   "stream_eff": null,
+   "gather_ns_per_elem": {
+    "0.25": 0.0262,
+    "1.00": 0.0274,
+    "4.00": 0.0324,
+    "16.00": 0.2124,
+    "64.00": 0.3094,
+    "256.00": 0.3352,
+    "1024.00": 0.342
+   },
+   "lone_warp_ns_per_step": {
+    "1.00MB_deg4096": 80.0,
+    "1.00MB_deg32768": 50.31,
+    "16.00MB_deg4096": 79.5,
+    "16.00MB_deg32768": 63.47
+   },
+   "hub_under_load_ns_per_step": {
+    "16384": 68.0,
+    "65536": 106.69,
+    "262144": 340.94
+   },
+   "launch_sync_us": 5.03
+  },
+  "host_link": [
+   {
+    "gpu": 0,
+    "h2d_GBs": 11.85,
+    "d2h_GBs": 13.18,
+    "h2d_latency_us": 4.7
+   },
+   {
+    "gpu": 1,
+    "h2d_GBs": 11.79,
+    "d2h_GBs": 13.18,
+    "h2d_latency_us": 4.5
+   }
+  ],
+  "gpu_to_gpu": {
+   "peer": {
+    "GBs": 5.83,
+    "latency_us": 10.7
+   },
+   "staged": {
+    "GBs": 6.23,
+    "latency_us": 9.8
+   }
+  },
+  "swap_us": {
+   "plain": [
+    [
+     4096,
+     17.88
+    ],
+    [
+     16384,
+     34.69
+    ],
+    [
+     65536,
+     46.91
+    ],
+    [
+     262144,
+     120.76
+    ],
+    [
+     1048576,
+     367.14
+    ],
+    [
+     4194304,
+     1378.5
+    ],
+    [
+     16777216,
+     5405.74
+    ],
+    [
+     67108864,
+     21518.55
+    ],
+    [
+     268435456,
+     85942.55
+    ]
+   ],
+   "chunk": [
+    [
+     4096,
+     17.82
+    ],
+    [
+     16384,
+     34.65
+    ],
+    [
+     65536,
+     46.07
+    ],
+    [
+     262144,
+     120.87
+    ],
+    [
+     1048576,
+     366.79
+    ],
+    [
+     4194304,
+     1378.09
+    ],
+    [
+     16777216,
+     3493.75
+    ],
+    [
+     67108864,
+     11992.57
+    ],
+    [
+     268435456,
+     45991.1
+    ]
+   ],
+   "peer": [
+    [
+     4096,
+     17.08
+    ],
+    [
+     16384,
+     19.41
+    ],
+    [
+     65536,
+     31.79
+    ],
+    [
+     262144,
+     59.36
+    ],
+    [
+     1048576,
+     187.23
+    ],
+    [
+     4194304,
+     757.63
+    ],
+    [
+     16777216,
+     3158.17
+    ],
+    [
+     67108864,
+     12013.49
+    ],
+    [
+     268435456,
+     47875.8
+    ]
+   ]
+  },
+  "swap_GBs_per_direction_largest": {
+   "plain": 3.12,
+   "chunk": 5.84,
+   "peer": 5.61
+  }
+ },
+ "network": {
+  "alpha_us": 470.2,
+  "beta_MBs": 111.4,
+  "Mbit_s": 891,
+  "per_host": false,
+  "source": "report/mn_data.json: fit_net of the ring all-gather probe in results/multinode/mn_clean.txt, one fit for all four machines"
+ }
+}

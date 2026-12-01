@@ -1,0 +1,36 @@
+# friendster cuda4.cims.nyu.edu Sat Nov 21 04:22:00 PM EST 2026
+CUDA error out of memory at pagerank.cu:227
+graph /scratch/rvt2018/p4data/friendster.bin: n=124836180 m=3612134270 (14.45 GB edges), load 7.6 s
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.589 s (contexts 0.681, graph copy 4.421) | 20 iters 23.120 s = 1155.984 ms/iter [compute 1076.443, exchange 79.536, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,plain,4194304,-1.000,6.5885,23.1197,1.155984,1.076443,0.079536,0.000004,0.0000
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.587 s (contexts 0.677, graph copy 4.424) | 20 iters 22.390 s = 1119.513 ms/iter [compute 1076.535, exchange 42.974, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,chunk,4194304,-1.000,6.5870,22.3903,1.119513,1.076535,0.042974,0.000004,0.0000
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.534 s (contexts 0.671, graph copy 4.378) | 20 iters 22.178 s = 1108.920 ms/iter [compute 1076.570, exchange 32.347, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,peer,4194304,-1.000,6.5344,22.1784,1.108920,1.076570,0.032347,0.000004,0.0000
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.594 s (contexts 0.677, graph copy 4.431) | 20 iters 22.219 s = 1110.933 ms/iter [compute 1077.266, exchange 33.664, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,p2p,4194304,-1.000,6.5935,22.2187,1.110933,1.077266,0.033664,0.000004,0.0000
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.532 s (contexts 0.674, graph copy 4.370) | 20 iters 23.147 s = 1157.331 ms/iter [compute 1077.208, exchange 80.119, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,plain,4194304,-1.000,6.5325,23.1466,1.157331,1.077208,0.080119,0.000004,0.0000
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.594 s (contexts 0.683, graph copy 4.423) | 20 iters 22.404 s = 1120.203 ms/iter [compute 1077.227, exchange 42.971, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,chunk,4194304,-1.000,6.5936,22.4041,1.120203,1.077227,0.042971,0.000004,0.0000
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.549 s (contexts 0.675, graph copy 4.386) | 20 iters 22.194 s = 1109.717 ms/iter [compute 1077.195, exchange 32.518, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,peer,4194304,-1.000,6.5493,22.1943,1.109717,1.077195,0.032518,0.000004,0.0000
+  GPU0: vertices 43326253, edges 1806067149 (50.0%)
+  GPU1: vertices 81509927, edges 1806067121 (50.0%)
+setup 6.575 s (contexts 0.674, graph copy 4.412) | 20 iters 22.215 s = 1110.755 ms/iter [compute 1077.085, exchange 33.666, reduce 0.004 ms/iter] | last L1 change 1.99e-04 | sum 1.000000
+CSV,/scratch/rvt2018/p4data/friendster.bin,124836180,3612134270,2,p2p,4194304,-1.000,6.5753,22.2151,1.110755,1.077085,0.033666,0.000004,0.0000
+# done Sat Nov 21 04:27:45 PM EST 2026
